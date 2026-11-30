@@ -1,17 +1,5 @@
 {
  "seen": {
-  "0d03322e22e18a5b": {
-   "ts": 1795471211.914273,
-   "tok": [
-    "24",
-    "식품공장",
-    "안전상황실",
-    "없어",
-    "음성",
-    "인명피해",
-    "화재"
-   ]
-  },
   "06628ddb9e511d44": {
    "ts": 1795473105.488935,
    "tok": [
@@ -12046,7 +12034,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-11-30",
+ "last_heartbeat": "2026-12-01",
  "events": [
   {
    "ts": 1795583535.907575,
@@ -12102,20 +12090,11 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-11-30",
- "gpt_alerts_since_heartbeat": 3,
+ "last_gpt_heartbeat": "2026-12-01",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/01 06:46",
  "gpt_events": [
-  {
-   "ts": 1795668981.53951,
-   "when": "11/26 13:40",
-   "title": "[인천TV] 인천 남동국가산단 제조공장 화재··· 소방 인력 104명 투입 ...",
-   "what": "인천 남동산단 제조공장 화재 진화 중",
-   "occurred": "11-26 12:15",
-   "updates": 1,
-   "co": ""
-  },
   {
    "ts": 1795670929.074868,
    "when": "11/26 14:14",
