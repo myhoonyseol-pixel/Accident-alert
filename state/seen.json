@@ -12031,6 +12031,17 @@
     "추락해",
     "폐기물처리장"
    ]
+  },
+  "75f636a8add80ff9": {
+   "ts": 1796077078.343357,
+   "tok": [
+    "30",
+    "양주",
+    "작업자",
+    "저류조",
+    "추락",
+    "폐기물처리장"
+   ]
   }
  },
  "initialized": true,
@@ -12093,7 +12104,7 @@
  "last_gpt_heartbeat": "2026-12-01",
  "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/01 06:46",
+ "gpt_last_status_at": "12/01 07:18",
  "gpt_events": [
   {
    "ts": 1795670929.074868,
