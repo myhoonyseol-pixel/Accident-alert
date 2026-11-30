@@ -12006,6 +12006,18 @@
     "직원",
     "평촌"
    ]
+  },
+  "83feab9e4083cb58": {
+   "ts": 1796036857.968582,
+   "tok": [
+    "16",
+    "건설현장",
+    "사망",
+    "생명안전공원",
+    "안산",
+    "안전조치",
+    "적절했나"
+   ]
   }
  },
  "initialized": true,
@@ -12068,7 +12080,7 @@
  "last_gpt_heartbeat": "2026-11-30",
  "gpt_alerts_since_heartbeat": 1,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "11/30 18:48",
+ "gpt_last_status_at": "11/30 20:07",
  "gpt_events": [
   {
    "ts": 1795647386.978938,
