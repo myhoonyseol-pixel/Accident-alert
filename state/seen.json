@@ -1,34 +1,5 @@
 {
  "seen": {
-  "e751b0980bb1e07c": {
-   "ts": 1795479746.218021,
-   "tok": [
-    "149",
-    "공장",
-    "영등포구",
-    "이용",
-    "일로",
-    "주민",
-    "창고",
-    "파크골프장",
-    "화재",
-    "확대"
-   ]
-  },
-  "4b7e3b0121361fcf": {
-   "ts": 1795479746.21923,
-   "tok": [
-    "24",
-    "30",
-    "난항",
-    "사망",
-    "사탕공장",
-    "신원",
-    "실종",
-    "인니",
-    "화재"
-   ]
-  },
   "a91c9a963f7afc8e": {
    "ts": 1795480702.461091,
    "tok": [
@@ -12199,6 +12170,68 @@
     "피해",
     "화재"
    ]
+  },
+  "8d622652ffbdd68d": {
+   "ts": 1796084743.570972,
+   "tok": [
+    "30",
+    "깊이",
+    "쓰레기",
+    "양주",
+    "음식물",
+    "작업자",
+    "저류조",
+    "추락",
+    "폐기물처리장"
+   ]
+  },
+  "0679238af5be60b3": {
+   "ts": 1796084743.572579,
+   "tok": [
+    "감독",
+    "공동대표",
+    "공장",
+    "노동부",
+    "멈춤만",
+    "사망",
+    "올해",
+    "이상균",
+    "조민수",
+    "중에",
+    "현대중공업"
+   ]
+  },
+  "d29fb1ba7defaf93": {
+   "ts": 1796084743.574015,
+   "tok": [
+    "50",
+    "경산",
+    "공장",
+    "부상",
+    "압량",
+    "여성",
+    "화재"
+   ]
+  },
+  "01bf4a10668cd9b6": {
+   "ts": 1796084743.575254,
+   "tok": [
+    "50",
+    "경산",
+    "공장",
+    "부상"
+   ]
+  },
+  "54c3bb54c7d325a4": {
+   "ts": 1796084743.576644,
+   "tok": [
+    "50",
+    "경산",
+    "공장",
+    "부상",
+    "압량읍",
+    "여성"
+   ]
   }
  },
  "initialized": true,
@@ -12255,13 +12288,36 @@
    "reports": 1,
    "casualty": false,
    "co": ""
+  },
+  {
+   "ts": 1796084757.295368,
+   "when": "12/01 09:05",
+   "title": "이상균·조민수 HD현대중공업 공동대표, 노동부 감독 중에도 또 사망…올해 전 공장 멈춤만 3번",
+   "updates": 0,
+   "tok": [
+    "감독",
+    "공동대표",
+    "공장",
+    "노동부",
+    "멈춤만",
+    "사망",
+    "올해",
+    "이상균",
+    "조민수",
+    "중에",
+    "현대중공업"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sME5NYUNzZE84WjNZS2lGLU1hRG1sTzRiM2ljVzk2Q0V3ZnAtczVIUXN1bG10NWV2Q2g1RFpaUmhLTElmZFpjcUJhS1pVVk83SkhqM0hrQUhZbjJfTk1MWDBDSnJFUdIBa0FVX3lxTE95dDJDbzAzaldlTDJWZ2cyT2VrelVxQk1ldWZjdWlfdmlzdkRKZmZVR3dMRlJnS3FjZldLR0Exdk44WFRhbDVpMFhFOExDVHk5anMwcnFXamFxczhVU3NPOGhSZ1BRQzA4dFBF?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": "HD현대중공업"
   }
  ],
- "sent_since_heartbeat": 0,
+ "sent_since_heartbeat": 1,
  "last_gpt_heartbeat": "2026-12-01",
- "gpt_alerts_since_heartbeat": 1,
+ "gpt_alerts_since_heartbeat": 2,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/01 08:54",
+ "gpt_last_status_at": "12/01 09:25",
  "gpt_events": [
   {
    "ts": 1795682378.736237,
@@ -12397,6 +12453,15 @@
    "occurred": "",
    "updates": 0,
    "co": ""
+  },
+  {
+   "ts": 1796084755.071384,
+   "when": "12/01 09:05",
+   "title": "이상균·조민수 HD현대중공업 공동대표, 노동부 감독 중에도 또 사망…올해 전 공장 멈춤만 3번",
+   "what": "HD현대중공업 현장서 노동자 사망",
+   "occurred": "",
+   "updates": 0,
+   "co": "HD현대중공업"
   }
  ],
  "gpt_silent": [
