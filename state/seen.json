@@ -6840,6 +6840,20 @@
     "중이던",
     "지붕"
    ]
+  },
+  "768e2ca1ab843132": {
+   "ts": 1796385915.724652,
+   "tok": [
+    "11",
+    "4000",
+    "대피",
+    "병원",
+    "이송",
+    "일만에",
+    "청주공장",
+    "하닉",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -6910,9 +6924,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2026-12-04",
- "gpt_alerts_since_heartbeat": 4,
+ "gpt_alerts_since_heartbeat": 5,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/04 18:57",
+ "gpt_last_status_at": "12/04 21:05",
  "gpt_events": [
   {
    "ts": 1796075174.304292,
@@ -7048,6 +7062,15 @@
    "occurred": "",
    "updates": 0,
    "co": "한화"
+  },
+  {
+   "ts": 1796385926.296788,
+   "when": "12/04 19:38",
+   "title": "11일만에 또…SK하닉 청주공장 화재, 4000명 대피-8명 병원 이송",
+   "what": "SK하이닉스 청주공장 화재로 4000명 대피·8명 이송",
+   "occurred": "",
+   "updates": 0,
+   "co": "SK하이닉스"
   }
  ],
  "gpt_silent": [
