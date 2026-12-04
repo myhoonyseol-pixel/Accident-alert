@@ -6866,7 +6866,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-04",
+ "last_heartbeat": "2026-12-05",
  "events": [
   {
    "ts": 1796084757.295368,
@@ -6932,29 +6932,11 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-04",
- "gpt_alerts_since_heartbeat": 7,
+ "last_gpt_heartbeat": "2026-12-05",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/05 06:53",
  "gpt_events": [
-  {
-   "ts": 1796079000.320847,
-   "when": "12/01 07:31",
-   "title": "경산 압량읍 다용도 공장 화재…50대 여성 중상",
-   "what": "경산 공장 화재로 50대 여성 중상",
-   "occurred": "",
-   "updates": 0,
-   "co": ""
-  },
-  {
-   "ts": 1796084755.071384,
-   "when": "12/01 09:05",
-   "title": "이상균·조민수 HD현대중공업 공동대표, 노동부 감독 중에도 또 사망…올해 전 공장 멈춤만 3번",
-   "what": "HD현대중공업 현장서 노동자 사망",
-   "occurred": "",
-   "updates": 0,
-   "co": "HD현대중공업"
-  },
   {
    "ts": 1796121790.60059,
    "when": "12/01 13:00",
