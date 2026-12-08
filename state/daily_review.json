@@ -1,601 +1,1035 @@
 {
- "generated_at": "2026-12-07 12:43",
+ "generated_at": "2026-12-08 16:48",
  "missed_candidates": [
   {
-   "title": "[AI 남동이] 449점 중 뽑힌 '건설 추락 예방' 아이디어 16선",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZC1hM0FWWllxZUlIMlI0WDBrVzI2dTd2STE3bE1iQzJGWEQxR3RCNl9wNlZid3dwNnNMTzlWZmRGMnJGNzI1T05LbGhIbXFweEdtZTNuUldnN2xPMEQtcGN6TkNmYnZoY2pjaHVKc2dPN1HSAXNBVV95cUxOUmQtYTNBVlpZcWVJSDJSNFgwa1cyNnU3dkkxN2xNYkMyRlhEMUd0QjZfcDZWYnd3cDZzTE85VmZkRjJyRjcyNU9OS2xoSG1xcHhHbWUzblJXZzdsTzBELXBjek5DZmJ2aGNqY2h1SnNnTzdR?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "추락"
-   ],
-   "published": "12/06 21:15"
-  },
-  {
-   "title": "강원대학교 춘천안전보건관리센터, 고유미 메디컬코칭센터 대표 초청 근로자 건강 지키는 산업재해 예방교육 실시",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qV09sMTVhRjVucUdnTjdDLVNaek1RenlPSkx2eXVndnM4NXJSUjNMZUk3YjJkdzJCVDFpWkJwWVlYcnpQLWtZdU1ndVBSSkxBUlFmT1ZZN0ZhRlBfbTBUQXVtNzhnRFYwQjRIYktBZ1c?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "산업재해"
-   ],
-   "published": "12/07 07:55"
-  },
-  {
-   "title": "'전 세계 충격' 맨주먹 복싱 사고, 38세 선수 끝내 사망 \"종목 없애야... 사람 목숨 위험해\" 비판 세례 · 현장 상황은?",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TeHYxUHRGcVA4MFU2YzgwYWpXa1prWnFZV0c0dWFTeGtreXRyT1RseW4ycy1uak9jR1lHNmgta1hxVElJOTBQZ3lfQWFJU24tQWxoQ3pKU1AyU2lo?oc=5",
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
    "source": "구글뉴스",
    "hits": [
     "사망"
    ],
-   "published": "12/07 01:50"
+   "published": "12/08 15:49"
   },
   {
-   "title": "은평서 야간 쓰레기 수거하던 30대, 청소차 충격 뒤 끼임 사망",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ad3Bod3ZXZlcwWkNkY1lZalJqUllvYzA1MkZjNFJ4cHo2STk1WF9NSC1XWlN0b1Vnc1V4WEFRbTNMRlJTeGNqRF9waThUczQwRGFRZXpEcXdWY200TGNIb2cwLUZhVjd3a2c?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
-    "사망"
-   ],
-   "published": "12/06 13:02"
-  },
-  {
-   "title": "충남소방본부 “12월에는 산업현장 화재 주의하세요”",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10aGVsM3NQNEdPNUgwTjNSVTVjUmJIeFVNMko0Wm5ZZlQtMXZHeHo3OFdBekY5aGt2S1dXQ2s5THVmNUt3NWRLV1BDVUlDNGhQRjhMT1prRE5HWU9IRDYtcUpEdDFpMENB?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 08:38"
-  },
-  {
-   "title": "[AI 남동이] 449점 중 뽑힌 '건설 추락 예방' 아이디어 16선",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZC1hM0FWWllxZUlIMlI0WDBrVzI2dTd2STE3bE1iQzJGWEQxR3RCNl9wNlZid3dwNnNMTzlWZmRGMnJGNzI1T05LbGhIbXFweEdtZTNuUldnN2xPMEQtcGN6TkNmYnZoY2pjaHVKc2dPN1HSAXNBVV95cUxOUmQtYTNBVlpZcWVJSDJSNFgwa1cyNnU3dkkxN2xNYkMyRlhEMUd0QjZfcDZWYnd3cDZzTE85VmZkRjJyRjcyNU9OS2xoSG1xcHhHbWUzblJXZzdsTzBELXBjek5DZmJ2aGNqY2h1SnNnTzdR?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "추락"
-   ],
-   "published": "12/06 21:15"
-  },
-  {
-   "title": "[정상민의 프롭테크‘썰’] 사고가 나기 전에 AI가 위험을 알린다면…중대재해 예방도 AX 시대",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTJ3dGVONng2X1I1bUpnQTVRbEJQSk9YZFY4dnE3S0pOenVkS2FvUzk4eGFydy1vakJwVXhoem1lSE1ON2dJTTFCYkZabXhiVkxSWmJCTE5LdTR5ZV9jeGJldHg3RnN0Mk5RRS1jSDFOR2RkUTNZMTRiaWplem5nQ0xtVmY?oc=5",
+   "title": "반도건설, 통역 안경 도입…중대재해 8년 제로 도전",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ua1JWOWVYcVdHUVgzRnNTZWVUYmo5c1B5cGw1eFFfSmdhdWRYY2s2REpQeGUwUXV3Sk5ZblIzdmpTOWdGRHFmOFpXdlVBU3o4WmVr?oc=5",
    "source": "구글뉴스",
    "hits": [
     "중대재해"
    ],
-   "published": "12/06 15:50"
+   "published": "12/08 12:51"
   },
   {
-   "title": "인천시의회 도건위, 루원복합청사 낙하물 사고 현장 점검",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wX3RINnVqaUxvcFhfZFhER3lncnp6MXp6T3hVclhVZld4NFVPQU5CejhJUGFvZkppMzFhckpZanJiR2RKemtSYWJxbENoZEFid29YRm1qdzBIYTJnZXplcnJQM2ZCWkNIMmZr?oc=5",
+   "title": "건설 추락 예방 제안 8건, 5억 원 미만 현장에 닿으려면 필요한 것",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91amNWRlVRMVdxTmtOcnU4OGpKSmxLYlE4R0p4WG1xaXNNSHp5U0R0WmZpRWZsa2ZPVFRLM3FaTEdsVTFnRnRvaW9TdlJTMml5b3gtX3o1XzdRckpMZmdQd2g4b0F2eEZPMXRCa9IBb0FVX3lxTFB3UE4zQy1aZ0FIVDVwak1fdW14U1lfUnVmbjlCNDZ5TXhKWGF5LVJOTFVJQnZvR2UyZW9mZGpIb2IwcVFmay1qUWlEYXBOZkFHSk1oV0N3b1Bmczh1cGJpNjRZMV9rOXloU1RkZVNIbw?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "낙하"
+    "추락"
    ],
-   "published": "12/06 15:17"
+   "published": "12/08 10:19"
   },
   {
-   "title": "관광열차 차고지 붕괴 덮친 원주 반곡역 공사 준공 3년 지연",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04cUR0NXVzSTVkaXhKLTlOc3U0S2RnX0QtSDVOVzBjeTdXTDEzUGg5VjdwZ3E3SXNBZDNZVlV1UTc5eFB6QjluZDlKOHowNWhNUEMydGdVd0RJekdDQzJ6RUNqT1N5cHlwOTFr?oc=5",
+   "title": "반도건설, 외국인 근로자·협력사 안전관리 강화…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXR3M0V0tkdGNuR3dvYTU2U3ZJVERfSG1IZ2pxT09TcGVSanliR0dTVTlMcWl0X19SYldzalBCMnhvYVBXR19DZUtlZ1QxV3ozM0wwaFpXMmRXUQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 10:39"
+  },
+  {
+   "title": "반도건설, 중대재해 ZERO 8년 목표 달성 눈앞… 협력사 및 외국인 근로자 소통 강화",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa2owcnAyMVp3SjJVWjNCalRYTWZhZXpnYXhEbmRKYi1iSHNvTjIza0YtNGdCd1RiWVBkTlJGYldWVGpsSTdsLXVESlBKc3BpanBtbkNTX3pRaHk2RDVHNkl5cWtDd2JC?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 13:24"
+  },
+  {
+   "title": "[뉴스워커_반도건설] 스마트 안경으로 외국인 근로자와 소통…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsTVF5VXZ0UmtyY1EyNExCbUZvcV9xOUxES2NWYjR0dWhYLUUyLTY4d0lYMXp2NDUtRmxBTGtKd19nN0xmRFozYzF1ZTBUMDNKUFYtQzRSdnJBYm9LSC05LUJWWG9uaE9sR2xLOFJISVjSAXRBVV95cUxNY1YzdEdYNUNMMWJOdVYyWXU0YUFPLVZzV2Zsek9JODhGaEQ1X1IxWDBXYWt3MUtVMnBGRzBxcVduWjNIZUgtdUh5WWxLOU1tTmtlcmEweDNoYnRnY2RiRGxTZHgwdU8wbzkzalAtZHp2cVp0VQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 15:20"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해",
+    "사망"
+   ],
+   "published": "12/07 18:11"
+  },
+  {
+   "title": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoXy1rS2F2OTNEN0lMWVc0WHc0Sk5PN2ZxTUFWcHBkbFVNaHVyLXhyeUtkOU5VTW1jWmhOUGdOaDlWbEVZSk9TcnNIdXlFMHVrYzV6SkJVMFdJVHIwRmlGQmRfcVJXcEt0UTh4SE1uWQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 12:30"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNdTVYaXlyNlJvMXJrcFRESWJoWHh2UjZiMG1oMG1TYklQUWp0UzYtcmN1RHd5WmZBamNQYkpnLU1ZUG16cTRRZWozUUJDc1Z4V3BXa1BicXp1dGFBRlE4ZjhzRmlweUcyMVdsUHBDNGRIY0kx0gF0QVVfeXFMUE11NVhpeXI2Um8xcmtwVERJYmhYeHZSNmIwbWgwbVNiSVBRanRTNi1yY3VEd3laZkFqY1BiSmctTVlQbXpxNFFlajNRQkNzVnhXcFdrUGJxenV0YUFGUThmOHNGaXB5RzIxV2xQcEM0ZEhjSTE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "화재로 멈춘 서천특화시장 재건축 재시동…새 시공사와 공사 재개",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTDNISzNPNTRyemI3VkhBbndXbm15SFFVQUZfWjhMQUFvQ0NNUGRYREtZZU9hTWdydmRJMWdtYzZFTktkTlhIRk9QbG1pSE5MMlZkaFM2bTFTNFI3WjlHX0dyNmIxUzdvWEhaU2FR0gFuQVVfeXFMTzBMM0hLM081NHJ6YjdWSEFud1dubXlIUVVBRl9aOExBQW9DQ01QZFhES1llT2FNZ3J2ZEkxZ21jNkVOS2ROWEhGT1BsbWlITkwyVmRoUzZtMVM0UjdaOUdfR3I2YjFTN29YSFpTYVE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 11:35"
+  },
+  {
+   "title": "화마에 무너진 서천특화시장 다시 일어선다… 새 시공사 선정·재건축 본격화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRHo1MGhpeTBGQ05HcWhpU3BQbVNkZnpfUVZoSy1XTDI0ZzY3UFdLeHVIMko4U3hQRmlOMnJERGRYZU9Ea2dvczNDX19lNXpBbERKTVJ0b1ZjQ3ZVaHdtNzd2c0M1a25fMWlj?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "무너진"
+   ],
+   "published": "12/08 15:53"
+  },
+  {
+   "title": "화재로 멈춘 서천특화시장 재건축 재시동…새 시공사와 공사 재개",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTDNISzNPNTRyemI3VkhBbndXbm15SFFVQUZfWjhMQUFvQ0NNUGRYREtZZU9hTWdydmRJMWdtYzZFTktkTlhIRk9QbG1pSE5MMlZkaFM2bTFTNFI3WjlHX0dyNmIxUzdvWEhaU2FR0gFuQVVfeXFMTzBMM0hLM081NHJ6YjdWSEFud1dubXlIUVVBRl9aOExBQW9DQ01QZFhES1llT2FNZ3J2ZEkxZ21jNkVOS2ROWEhGT1BsbWlITkwyVmRoUzZtMVM0UjdaOUdfR3I2YjFTN29YSFpTYVE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 11:35"
+  },
+  {
+   "title": "화마에 무너진 서천특화시장 다시 일어선다… 새 시공사 선정·재건축 본격화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRHo1MGhpeTBGQ05HcWhpU3BQbVNkZnpfUVZoSy1XTDI0ZzY3UFdLeHVIMko4U3hQRmlOMnJERGRYZU9Ea2dvczNDX19lNXpBbERKTVJ0b1ZjQ3ZVaHdtNzd2c0M1a25fMWlj?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "무너진"
+   ],
+   "published": "12/08 15:53"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "“윤석열·한동훈 악수한 그곳”…화재났던 서천 수산시장 재건축 첫삽",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yYm16OF9mcXd4cFpVSGc3TW45d3BTS19qR2RodXpjZDgzSVRQVkJMd1V0T1EtaEI2MklJejd0SHdYZjByQ0VPWkpibWtteDI5TVlJb1hB?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 11:04"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "사망사고 잇따르는 태영건설… ‘취임 1주년’ 이강석 대표 안전경영 ‘흔들’",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSdIBb0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해",
+    "사망"
+   ],
+   "published": "12/07 18:11"
+  },
+  {
+   "title": "경기도, 중대재해 예방 사각지대 해소 지원사업 성과 공유회",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KR0ZwVGtna2EyclkzSlg1MGt3NWVGQm9MLXlfcmEwZW9BZWk4Y2xwWlA1RkR1MGZ5amxfRnBocW52MVEwcTBsMkZ3TWo4RWtmbzJYYmE4S3VzeWFh?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/07 18:34"
+  },
+  {
+   "title": "경기도, 올해 첫 지역 맞춤형 중대재해 예방사업 성과 공유",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dXZpMmFUUzJYN3BrSE12QXRYZlNMYmdwVWgtMnlyS21VSktsVndKN2NoQ1Zoc2VHdlB4Ty1LWDQwb2hKcVpZbmJtYk9ONDNhUkxjbDVmWElNSmZLZGZIS0l0VkMyOTJ4N1VF0gFrQVVfeXFMUDl1dmkyYVRTMlg3cGtITXZBdFhmU0xiZ3BVaC0yeXJLbVVKS2xWd0o3Y2hDVmhzZUd2UHhPLUtYNDBvaEpxWlluYm1iT040M2FSTGNsNWZYSU1KZktkZkhLSXRWQzI5Mng3VUU?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/07 18:04"
+  },
+  {
+   "title": "새만금 방조제 공사현장서 노동자 사망 … '작업 중 바다로 추락'",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0LW1qbTJJUDV0QU5lbzZ5ZmpFeDhRaF9ZSHMxR3gxYnBLbkNtSGZnN2ZoQWFqYnNEb24zVk9oUVZhNk03cW5kUm5UQ19LM0VQaWhEbnpGNmFXaVhNeFd2dDFvSWRKWnMzNmRGX204YjhWSWPSAXNBVV95cUxQNC1tam0ySVA1dEFOZW82eWZqRXg4UWhfWUhzMUd4MWJwS25DbUhmZzdmaEFhamJzRG9uM1ZPaFFWYTZNN3FuZFJuVENfSzNFUGloRG56RjZhV2lYTXhXdnQxb0lkSlpzMzZkRl9tOGI4Vklj?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락",
+    "사망"
+   ],
+   "published": "12/07 21:17"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "경기도, 중대재해 예방사업 성과평가 A등급… 소규모 사업장 350곳 안전관리 지원",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvZER3NnNoU2tIbzBuNDQ4ZFU4bHMzelYzdEQ4Y0R6UWU5RTcxNGpGUnhTMTIxSlR2S3ZWd2VpSWFIbWxJOF81Qy04YXpueVJIbm02eG0wMjlyV0RNcTNnWFZWbzdKNkE4YmZvZXdRNjE3dk1WZzJkOVRn?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/07 17:23"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해",
+    "사망"
+   ],
+   "published": "12/07 18:11"
+  },
+  {
+   "title": "건설 추락 예방 제안 8건, 5억 원 미만 현장에 닿으려면 필요한 것",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91amNWRlVRMVdxTmtOcnU4OGpKSmxLYlE4R0p4WG1xaXNNSHp5U0R0WmZpRWZsa2ZPVFRLM3FaTEdsVTFnRnRvaW9TdlJTMml5b3gtX3o1XzdRckpMZmdQd2g4b0F2eEZPMXRCa9IBb0FVX3lxTFB3UE4zQy1aZ0FIVDVwak1fdW14U1lfUnVmbjlCNDZ5TXhKWGF5LVJOTFVJQnZvR2UyZW9mZGpIb2IwcVFmay1qUWlEYXBOZkFHSk1oV0N3b1Bmczh1cGJpNjRZMV9rOXloU1RkZVNIbw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 10:19"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "사망사고 잇따르는 태영건설… ‘취임 1주년’ 이강석 대표 안전경영 ‘흔들’",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSdIBb0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "반도건설, 중대재해 ZERO 8년 목표 달성 눈앞… 협력사 및 외국인 근로자 소통 강화",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa2owcnAyMVp3SjJVWjNCalRYTWZhZXpnYXhEbmRKYi1iSHNvTjIza0YtNGdCd1RiWVBkTlJGYldWVGpsSTdsLXVESlBKc3BpanBtbkNTX3pRaHk2RDVHNkl5cWtDd2JC?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 13:24"
+  },
+  {
+   "title": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoXy1rS2F2OTNEN0lMWVc0WHc0Sk5PN2ZxTUFWcHBkbFVNaHVyLXhyeUtkOU5VTW1jWmhOUGdOaDlWbEVZSk9TcnNIdXlFMHVrYzV6SkJVMFdJVHIwRmlGQmRfcVJXcEt0UTh4SE1uWQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 12:30"
+  },
+  {
+   "title": "[뉴스워커_반도건설] 스마트 안경으로 외국인 근로자와 소통…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jVjN0R1g1Q0wxYk51VjJZdTRhQU8tVnNXZmx6T0k4OEZoRDVfUjFYMFdha3cxS1UycEZHMHFxV25aM0hlSC11SHlZbEs5TW1Oa2VyYTB4M2hidGdjZGJEbFNkeDB1TzBvOTNqUC1kenZxWnRV0gF0QVVfeXFMTWNWM3RHWDVDTDFiTnVWMll1NGFBTy1Wc1dmbHpPSTg4RmhENV9SMVgwV2FrdzFLVTJwRkcwcXFXblozSGVILXVIeVlsSzlNbU5rZXJhMHgzaGJ0Z2NkYkRsU2R4MHVPMG85M2pQLWR6dnFadFU?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 15:20"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "반도건설, 외국인 근로자 소통·협력사 안전교육 강화…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nRjdsQ0RmcjNHcTBYaDJQOGdIV2J2cGFjNTRHN2Q1OS1CSzhSaEtSYW5rMllZNkNGTVlHS3NnYldEUDk4Y3dXS1dhZWpsU2Mya2EzYXVHbXBDZDU2bmJsYUlqc2ZNTkVkbkZ2VnNIQU1na1JHU0w0SkpB?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "반도건설, 중대재해 0건 목표 코앞…외국인 소통·협력사 안전교육 강화",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMzB6S3F0MVBhelZkNzlQSzc0VUljNm1xZkdiTUNuRWJaWlhXTkIwS3FkeFVzX0pfRHlNWW1rMjc1RHlONmttb1JNMzZETVpRMXNvWFJIQzNVUdIBWEFVX3lxTFB5Y3NUVGpYRkNWWjJ5bEtfUS1QaXJhdTA3SGNEYkk4VEJzdXhsSlNwNUlEOXNESXhyN2dYR1hHSTRNVS0tZDJZUHhkQVNHNmVsbXFFTEhBdXE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 11:25"
+  },
+  {
+   "title": "안전난간 설치 인건비도 안전관리비로···추락사고 예방 아이디어 눈길",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxV05OdFcxbmJWZzFMMTN1MUNGbVhHRnc4c2F4dE1iVFRXcm1VcWRnaHQ2MjhBS0lpam82UUpBNnM2cll3UmxGN0wzV1V2MENsZW5pbjlvd2ZEWXo0eWtQLW9jcXFObGJPV3RzUNIBbEFVX3lxTFAxV05OdFcxbmJWZzFMMTN1MUNGbVhHRnc4c2F4dE1iVFRXcm1VcWRnaHQ2MjhBS0lpam82UUpBNnM2cll3UmxGN0wzV1V2MENsZW5pbjlvd2ZEWXo0eWtQLW9jcXFObGJPV3RzUA?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/07 17:59"
+  },
+  {
+   "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해",
+    "사망"
+   ],
+   "published": "12/07 18:11"
+  },
+  {
+   "title": "새만금방조제 인근 작업자 바다에 빠져 숨져…군산해양경찰서 사고 경위 조사",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84d2lBb0xJa05rbzRQVndUMFJycV9Rb2tpMFlZLVpNanh4ZzR1SlNvSFZleEpwZThuUUExVzhHQ2ZIQWNSMnpuelREckFwajhhY1ZvbWRfcjY?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "숨져",
+    "바다에 빠"
+   ],
+   "published": "12/07 18:15"
+  },
+  {
+   "title": "만취 20대, 시동 켜진 우유배달차 몰다 남원 하천에 추락",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14OWJSel9LaVVkZmdqN01wRHRJMTBsNG5jOV9sTGdaM1JQSldYSzJSOVI5ZlV4VzhWMWV3czFUeWNIVC16VnN1X3lZVHg1VEk1UmhhV00xLTd5V0hUZi12Q3lfOFUxelF1N1lhcDc2T2hDdw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 14:50"
+  },
+  {
+   "title": "남원 정자 붕괴로 숨진 근로자 유족 “시가 설명 외면” : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrczNhZW05UndSYTRzdGVhWXJ2TURkX1pCcFBxeUVfV0RQXzlIdk16YVVfdEczRGtFeTN0SEZ1MldFamNVVTVpZGwwRQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "붕괴",
+    "숨진"
+   ],
+   "published": "12/08 16:33"
+  },
+  {
+   "title": "영덕 회동저수지 제방 일부 붕괴…주민 긴급 대피 명령 속에 영덕군수 현장 출동",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tc19wSlpBQ2lManFwdk42VzNkMjktSG9vb3BzdWl2bXlRcm45a0duMV9NSVN4M2hRdnNRWVEzamRRUE5IU2s2N3V3aXk5RVJEREoyYlNtNGxPQQ?oc=5",
    "source": "구글뉴스",
    "hits": [
     "붕괴"
    ],
-   "published": "12/07 11:25"
+   "published": "12/07 21:26"
   },
   {
-   "title": "[데스크 칼럼] 무너지는 건설산업의 생태계…민생경제 붕괴의 경고음을 외면할 것인가",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mbGxOR0hCU1diSjFzTHdHc0d0TXV4SnBTejR1eUMtNWdndDczMm9KT1BpY1J6NUJ5NVpOVEhtUDY0VFA4VlFieEQ1eDhYNDBKNkJXcmRzRm9uaXBoLVluSkQ2UlByMUEwV3Y0SVlpNA?oc=5",
+   "title": "행안부, 경북 영덕 회동저수지 붕괴 우려에 주민 대피 등 긴급조치",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wQll4WlFmS1N6WUc2LTRrc29IMXJaUXJnRlh4bFZhNThpQUxYQnNKV0paT2E2bkZUUm5NZ1p0TThmUngydW5MdmN2NHNoWXJwMksyNWlBNUFhTFc5eVFFT1pCeHZxczZDU1HSAW5BVV95cUxQc1pQUnFhTnZmd0dJaVMwYUt4eVlKbjJEUzhZZnllSnJnRnlPWDJLbkR5UGhmT2lqX2JWanNSZzdSdlowdEhMbzRUS1BmWDlRaFc3c3dwQWJyVTA1My1uQUxpSnVsX1QxUUlMOHBwdw?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "붕괴",
-    "무너지"
+    "붕괴"
    ],
-   "published": "12/07 08:22"
+   "published": "12/07 23:49"
   },
   {
-   "title": "남원시 쌍교동 팔각정 보수중 붕괴 50대 작업자 매몰돼",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ObFFmc2xEU1FWY1psbGo4WkNIbWFqOTNyY2ZoTkVoM1UyZUV1RndUem9JZ0g0Z0Y5c2tuWkY5S2FKWWdFa3MxYzhCYkJPMVhxcWFsek1TTG40NXZQX0NBYXk3T1ZyMk1uOEpn0gFrQVVfeXFMTk5sUWZzbERTUVZjWmxsajhaQ0htYWo5M3JjZmhORWgzVTJlRXVGd1R6b0lnSDRnRjlza25aRjlLYUpZZ0VrczFjOEJiQk8xWHFxYWx6TVNMbjQ1dlBfQ0FheTdPVnIyTW44Smc?oc=5",
+   "title": "윤호중 장관, 영덕 회동저수지 붕괴 우려에 주민 긴급대피 지시",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaMUcxTkJWdTg1aE1BcmV6Q3lpSE96d25TSkVXZnRCM3ZIU0lwT2tCNGFLMXJvNVVxblUyRWc2bW9STjhpX0JTWXlycnJSdTg?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "붕괴",
-    "매몰"
+    "붕괴"
    ],
-   "published": "12/06 18:43"
+   "published": "12/07 22:39"
   },
   {
-   "title": "청주 비하동서 BMW 차량 중앙선 넘어 충돌…2명 이송·차량 전소",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NzE5c0pEcm9VUS1FR3JVcGQ4R1Zqa1g3MWVRODdydTRfcTF5V3lyY2ZLTmwwTHpPRkw4Mmd4N1Fubnk3dnJRWk1JM1pZMy1VUGdFaTZVYXJQREFIZXNjNWxkUkJjejhnbGRn0gFwQVVfeXFMUFh4SFRwdVZSTXo5R2tFM1o0Um9uVzF0TE5pV3ZHX0J5d0ZhUFd0elpGbEo0WTI3WkgwVklyZkZZSks4RlRhQjBYMGtYd09iLWV2NDlPSm00S2JPVlBpMjN1cm9takZua0UxOVY0RU5Gcw?oc=5",
+   "title": "영덕 회동저수지 제방 일부 붕괴, 주민들 “공사·관리 부실 의혹”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOdFBQQm1WaDFDU1dzSXdieTAtWHgzRG5LYW9ESFdrWDNDakF4bGJ3Ulphb1dTcDlfWEtwY1htUWZpTFZiUjZ4QkVVY0FPSTFjQm05eVFXQU5nWG9iRUU1V3ZvRXVOSHk0VFE?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "충돌"
+    "붕괴"
    ],
-   "published": "12/06 21:10"
+   "published": "12/08 15:04"
   },
   {
-   "title": "낙뢰 772회 동반한 겨울비···전남광주 곳곳 화재·침수",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeHk5OGZpeVpZVDRMSXpLQk41NnNJR1BLYXFCaDlHY05QUTB4T0l5RlZySEhQemN1SFlsbzMyUUJRTXEtZ0g3c0pLM0J1aWRyVGVYdjFn?oc=5",
+   "title": "[종합] '겨울 폭우' 영덕 회동저수지 방수로 벽체 붕괴…주민 115명 대피했다 귀가",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CYjNncjlHQ280ZEowZmV6eTZtTVp6WnoxVlJYMFozLS1zY216eWlPakFCcl9KVXpQbFB4MlEySFlyUnJFVVdUcXVBTndHWG9ZV2dNbEdpaXlMYkI0?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "화재"
+    "붕괴"
    ],
-   "published": "12/06 17:24"
+   "published": "12/08 01:13"
   },
   {
-   "title": "[연재] 산업현장 안전에 미래 달렸다 – 콘센트 접촉에 의한 감전",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBWEJzclppckVxbUNBVUIwR2NsM1JSdHZPZkJTdHBDcUVuWTQzTHBGdlAyNFVYdEE0YXhOcDNkNWpXS0x3MjEzWUhFOXVVR3FfZnJzUDAyM0tBaVBwRkpaRUlKWDU5ZWxM?oc=5",
+   "title": "'때아닌 겨울 폭우' 영덕 회동저수지 방수로 붕괴·토사 유실…영덕·포항 주민 긴급 대피",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Gb3dFUHFIc1l5aTFvbWJycHg4enZTSy1hQk5VUW5jN0F5WmlMbFRNR1htVG1kVmh4UTB5REhsN25OUFBFN252Z0kyQk1RU1o2bkxBekxjWE9BQQ?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "감전"
+    "붕괴"
    ],
-   "published": "12/07 08:26"
+   "published": "12/07 21:50"
   },
   {
-   "title": "쓰레기 수거 작업 30대, 뒤에서 오던 청소 차량에 치여⋯앞 차량과 끼여 사망",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ONjZpdUpVd2wxR0RjbTc1M3JwQmFxRW80ZkkzeWxqSmV2VWZiZ3JZY20wX0lkd29zd2ItemdBWWZqbnVOeElOWHA5MA?oc=5",
+   "title": "영덕 회동저수지 붕괴 우려에…윤호중 주민 신속 대피 지시",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NM1FlSEFqeFhZUVVRdmstVm43ZWpNNHJDTTNuU2J1T1VSb2VEVDRQS0NjUGM5SG05N1JlczVOYWtidjQ3Z3JNM0FQeWR3N29UODF3UmF1NWE5UdIBWEFVX3lxTE5iTmpGTmtPLXpQVUFiYkxzSVdJMFRPNGpVT3c4Nm9DX1BEdmJDZjJDUDZpV3RTVXhsWGJZWDNZTVBTMEV5VGx2OVdLR1VzOVViTm9CX1pCamE?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "사망",
-    "끼여"
+    "붕괴"
    ],
-   "published": "12/07 09:08"
+   "published": "12/07 22:51"
   },
   {
-   "title": "은평구 '쓰레기 수거' 노동자, 청소차 끼임 사망",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16UllwV243NVBrOWF2Q3htYU9kbkRnY1VMdXlXNG5XYldWd2wyMk1TbVVfM3JjSzZqNlJJaDVHMms4MVNCVFZQY1ZNbXQxZGVXTlpwZzJGNUFUTzc5ZVU3VnVmZGx2VzNla0tjT2g5Y9IBc0FVX3lxTFBoUjM3NmdPSUpGTmlfaGxrTllOVW5GR3VWYkFkOUprNWFTWF80TVVHanF5M0l6MTNSUlZVQ3F1bnhfc0FLU2VOQXBqTWdzazd0Tk9xdGk4R3JnSWJVeF9JczRBSFpEcU00V2RSNUowdWJ3Z3c?oc=5",
+   "title": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoXy1rS2F2OTNEN0lMWVc0WHc0Sk5PN2ZxTUFWcHBkbFVNaHVyLXhyeUtkOU5VTW1jWmhOUGdOaDlWbEVZSk9TcnNIdXlFMHVrYzV6SkJVMFdJVHIwRmlGQmRfcVJXcEt0UTh4SE1uWQ?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "끼임",
-    "사망"
-   ],
-   "published": "12/07 08:37"
-  },
-  {
-   "title": "서울 은평구서 쓰레기 수거 작업하던 30대 청소차량 끼임 사고로 사망",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SY29SYzBLSXZWZ21nY2kzMXdGUUprNTdrVzg4VE8tanVsTzlnWWpaOXJCVGwwYTBPSWlDMTZfZkhrQkhKcnVHU1JLQkZZRFlnN2JRY085aTZQSXhIYk5odXFFcnBwbUFDcmREc0p3a1BPM1h6ZFNyT1BqSQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
-    "사망"
-   ],
-   "published": "12/06 13:13"
-  },
-  {
-   "title": "기본소득당, 은평구 청소노동자 사망 사고 철저한 진상 규명 촉구",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95RGRvcGNEYUZRdkFjeTNaUFhWLVR0UFBhRzI2WkRlanFHSHFRSm9KcF9ob0dlaGtYYURibmp5SkNFbUI4Sm4zcGVaSWx4Q1E5Z3gtQ1RDSjNtMlVLRm1mVDNVdjZ5MVRVM0pr?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "사망"
-   ],
-   "published": "12/07 12:02"
-  },
-  {
-   "title": "부산 앞바다서 물질하던 70대 해녀 사망",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVlYLXJLcERuLVR0U283MGtWWXhvclduZDNwZ3c5MzQyZmR4U004dVVBNVY0ODIwMnVvaVdDc3JGV2hBa1A0QlB4aGpfVlM3WHRQS1RHX0Y1cUc1WXNIZC1kR1F5RGJkdzk3ZkwxdlE0djVXUlV0aU9ZMHc0eTZ3ZUk2V3RFZjRuQW1oa09R?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "사망"
-   ],
-   "published": "12/06 14:41"
-  },
-  {
-   "title": "은평서 야간 쓰레기 수거하던 30대, 청소차 충격 뒤 끼임 사망",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ad3Bod3ZXZlcwWkNkY1lZalJqUllvYzA1MkZjNFJ4cHo2STk1WF9NSC1XWlN0b1Vnc1V4WEFRbTNMRlJTeGNqRF9waThUczQwRGFRZXpEcXdWY200TGNIb2cwLUZhVjd3a2c?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
-    "사망"
-   ],
-   "published": "12/06 13:02"
-  },
-  {
-   "title": "은평구서 쓰레기 청소차 끼임 사고…30대 남성 사망",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlNdDJUYkJqLTUyZTdrTFhfR2hZSnVkNk1TLUNPQnNFVk11X2R4Uk1Mcm1HU2JZUHltemlqaWswZTc5RjQ3dXBIV2lwMHFOdEE1TjdpSVlvZC1vQjItUE9xT005dFY4bHBHYzBEUDBUWEgwUHRURkx0dFVpclhURGpTM2JBQdIBZkFVX3lxTE9IRnR6Vm16NXBwQmlkZUxLaHlFZ1FXMENRVkFrSk9YUENaMVlsZm80UnRSR1liSXNxaU1LWHkwSFUxTks2ZU1yVGNrV0dKRDNmbEhHSWtHSEV6aURuZ2JXYVhqQnkxZw?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
-    "사망"
-   ],
-   "published": "12/06 15:11"
-  },
-  {
-   "title": "은평서 쓰레기 수거하던 30대 청년, 청소차 사이에 끼여 숨져",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaMmp3eFdmYjMxcUhfNVRGSi1UcUJ1VlNPZk5DQkxxUS1uTC05OTZtN2VONHd5VnplRmdhcEVlQ2xjbG5ROVFyWTdmczlTZE02WXhMWnpVdmJfdEFKZ1NCR2RmZzE1Z0k?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "숨져",
-    "끼여"
-   ],
-   "published": "12/06 19:15"
-  },
-  {
-   "title": "한밤중 쓰레기 수거하던 30대, 청소차 사이 끼여 참변",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zOXBVc2Q1NDQtQzNUckdjWTc1ZkFwOF9TN3FCWFJUZzRQMS14OTFWRFR2TlV5UDIxR2l3TzYyTmN0S0M5aTJILW4wenpNRXRSTk5qVHBmeHpyYXM?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "참변",
-    "끼여"
-   ],
-   "published": "12/06 14:36"
-  },
-  {
-   "title": "[안전한 일터] 도장 끝나기 전 크레인 시운전…발판서 작업하던 노동자 숨져",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ZkxPTC1meFVOaG1iUnhNOGhkeWtvU3FCdTItdWxjNjhQRDU5NG9YVjZkT0paX2tQVjlGUlRwYzVZbVZ5anczSjRyYnB1eGFJeF9FNVVQejZnNnFaQWo3aC10SmJrTUdMVzZYV1JBYUY?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "숨져"
-   ],
-   "published": "12/06 13:40"
-  },
-  {
-   "title": "한밤중 청소차량에 받히고 끼여 비극, 30대 작업자 사망…노동청 산재 조사중",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kNDJadjZkdjFhR19FQ2xFQzBNNmd2eFkxWGJJT2cxN0FWOWpQTlNSaU1sX0xCcFgyc05ZcWtRMnEwU3NDY2hZLXZnRHF5QQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "사망",
-    "끼여"
-   ],
-   "published": "12/06 13:38"
-  },
-  {
-   "title": "은평구서 청소차에 밀린 30대, 앞차 적재장치에 끼여 숨져...노동부 중대재해 조사",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKbmVveEVpcm1FTHN4VnowWXRMVjhGamZ4Rks3c1F0bjNrc2JLRS1rVmlkZ2pTT3hkNU5MVmFHZW4zRGF4T3J2aHZNN2tPVVhDU0hmNlY5UXpBeE80NDREVmxHN1pleFhCLUgxd01CR0Q?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "중대재해",
-    "숨져",
-    "끼여"
-   ],
-   "published": "12/06 13:10"
-  },
-  {
-   "title": "국과수 의존 없이 화재 원인 신속 규명…인천소방, 감정기관 구축",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNUHhCTUVwMUo3SFBQRGswNWRNdWp2TU1zYVRTcFBUcUVZRnhzcjY4bjh1Z0tHVVBFTVZMNU82bXo2TWNiYllOMHdsNGZDdnJ5dkpsb3Axek5ldUY1Tm13UC1xUVJzNGpUUkpSS1Z4TQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 08:59"
-  },
-  {
-   "title": "충남소방본부 “12월에는 산업현장 화재 주의하세요”",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10aGVsM3NQNEdPNUgwTjNSVTVjUmJIeFVNMko0Wm5ZZlQtMXZHeHo3OFdBekY5aGt2S1dXQ2s5THVmNUt3NWRLV1BDVUlDNGhQRjhMT1prRE5HWU9IRDYtcUpEdDFpMENB?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 08:38"
-  },
-  {
-   "title": "[포토] 12월에는 산업현장 화재 주의하세요",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VQUNjS285MFBnRnF1QmN2Q3B0NWNyYkpEWEhPcG9SaHl4WkNtN1N3alJkbEZMOGstZVpQUE4yT2FHWEVQaEhVNVNkNUtBVTNRYTdXM1pHNWpKTi1BZkFXQnJjVDhEWkxSMEtmTjNSOUxoYVE?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/06 13:41"
-  },
-  {
-   "title": "킬랑 반기팔판 탱크 화재, 페르타마, SPBU에 계속 정상적인 연료 공급 보장",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XTjRSUlI4YWg4MzBFLTNHalJUU1V6NEkxTXRHRnBaTlp6ekJTejJpdE5kMlk0Um9Mc1Bha2UwNGhKV0llU1lv?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/06 17:22"
-  },
-  {
-   "title": "이강인, 이번엔 5분 만에 어시스트 폭발! 코너킥 처리→푸빌 선제골...베티스전 1-0 리드",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDI1QWFJVVNaNXVOY3FHWUd3anZ2MjZZU1pPbFlLejBUaG9MbTI3WUdsVU9qNENGa01nMGx4Y0ZuampSTDVvcE1JQ0dNMmRrRHdhcmgya2hhYzJxSWluTkdMYXdVTFZyajlGaVdOX3pVVGVLRFY0ejlCNnMyNUtZaV9wY9IBlwFBVV95cUxOdEk0d2Q4VWZZOFFqRnRSeDZ5MjF1ZHpJU1JiNHU3MUNfbi1Md0VaUjFsbzRhUFZ3cTd5eXYyRDQzNTB3SVVKdkEzUWpfcUVieWZLRlNOT0Ztc0dhZTIybFFNUjZyR0szRUJWaTlQTUk0YlFmSlZvVXdZOU9pWGRHYnNQYzBKVm05YWRmYUVFNkZRbWhtaTNZ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "폭발"
-   ],
-   "published": "12/07 05:10"
-  },
-  {
-   "title": "[오늘(6일)의 사건·사고] 제주 트럭 충돌 10대 심정지.. 폭우에 캠핑카 3대 고립",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hWWtLWWdRNVJHamJyYzhYNFdwaGhoTGlVU05QclU2RlpTNmFDTzlKRnRoZ1cyLU54U2pGSFdRN0tEQmN1Sld1MW5Sb0x4RHh3TEhBQkItanptdDFTVXc?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "충돌"
-   ],
-   "published": "12/06 21:55"
-  },
-  {
-   "title": "‘전반에만 3골’ 폭발…대전, 울산 꺾고 2년 연속 준우승",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoaVBUWVhvVTl4TTVlWlIzT0d2Q2hyQzREUWthNkZHc00xb1VZYjRQeEJEam1TYmY1dDViZGxrV0ZOMXYxWUQxRlJVREtmbk80cmc?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "폭발"
-   ],
-   "published": "12/06 20:00"
-  },
-  {
-   "title": "‘쿠팡 화재’ 경보 울렸는데…방재실 직원이 6번 껐다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y3d0eVhoSUZVandVb2Z4bjJsRWx4anRRZ2lLajhEakpMX1o3bElzVkptT2laeHgtTFFhaDM2SzNuRmJ6bEsySUhQaWc5QUlOV05WVg?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/06 20:38"
-  },
-  {
-   "title": "원주소방서 ‘올해 11월 화재’ 전년 대비 소폭 증가",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQeWtuY0JJTGJtY2M3QWF6TU5MOUxja3ZRZWRaSk95ejhOR01BZWVnb2lUMWY0NUNDazN5ZjJhXzlFQ0pxRzQ5cGQybWNiaDR5TnV4dVJGWF9fcEFqam5HQzZfTlZhNHRPc0HSAW5BVV95cUxNZFlOczUyV0xfdHNjek9LanEwamlTd1VZZ2hRTlhYNjFZS3Q5OG9lQVVIUXZrbkRMTlZ0X3BLUWpDaGtROHpsNm9FUllMQmdTWHNyd1A0UnJnQmYtWVB4dG5SOU5SbFJtbW1fUkhHQQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 07:12"
-  },
-  {
-   "title": "소방청, 의소대 함께 화재예방 및 생활안전 지원 추진",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lc3RGRlFkN0tOcEphVVg3dVF0cXE2MHlzSDNQVk4xODhRVW4zQmkwd2U2by1Wd1lCN0JSbGU1UjRQQkp2N2pZS1FNT1hsSkJGR3hxY1JsZi1zWGhhbGt4ME93dG1XeGVFZlHSAW5BVV95cUxOMW1Qc1FqTG1OSnJTN3F3RzR6a1YxamFNQXdLRGZ2YThvMjQ3WGJOdjNtZTE5amIxbEJreDJHUWE3dU5GSlpKV0Rma3lZcGlsOUJOM081aUFILTRqMHEyYXRnenF1Zk1DaDRfZ1lhZw?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 06:51"
-  },
-  {
-   "title": "의창소방서, 일상 속 부탄가스 화재·폭발 사고 주의 당부",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4ZFdya2UxWjg2WE9UUzM3dmV6Sm5YbTZjNHlSdzN2dGNTcGVfLXVWRGhSNnk0SDhRNWdvZW5DV0JjX3dCaGJQWWVBZmRRdXFIeGdDSW1RRTVXcXkzNGFJbTdvZjVBN1RvcmfSAW5BVV95cUxQRUpLZElkNzd1dGpWVUc3dThiSWl1S2t2V1Rta2V6RklLTlZTRTNWcnF1Zi1OTlIyc3dTTHpxTGpkcHExZFBCYVd6SkRSRHd3YTVZUnBxRllyR09LVVVBb2FITWFqQmFWeDFrbVh0UQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재",
-    "폭발"
-   ],
-   "published": "12/07 07:12"
-  },
-  {
-   "title": "‘쿠팡 화재’ 경보 울렸는데…방재실 직원이 6번 껐다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y3d0eVhoSUZVandVb2Z4bjJsRWx4anRRZ2lLajhEakpMX1o3bElzVkptT2laeHgtTFFhaDM2SzNuRmJ6bEsySUhQaWc5QUlOV05WVg?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/06 20:38"
-  },
-  {
-   "title": "\"국과수 의존 던다\"…인천에 화재 원인 감정기관 설립",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjYzVHWjlOSWFiMVQ4dXdXRlh5ZWNOcmZPUktNX0NURXlWalVaY184cF94bUVoOWVzSFdXbmdDWVowRU85TTNOeF8zeWJTbnB5eXNIaQ?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 11:19"
-  },
-  {
-   "title": "[사건사고] 우박에 낙뢰 화재까지…주말 남부·제주 비바람 피해 外",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUUxDNTV3YjBoenN6Tm9lRk5mNE9ubzczXzJ0U0c5RUloNjVKSmQ1LUxtbl9TME8zazF1QjdOME5xa1EtanJsLUs5Ql9WUjB3WHd4ZG9GUmx5M0VndVlTbG9qRDlYdDA?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 09:14"
-  },
-  {
-   "title": "최보라 경기도의원, “경기도, 이용객 11만 명 청소년수련시설, 화재와 추락 위험 방치해선 안 돼”",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aS1JlazltMTh3ZXZ3T0tMZmJHX0hNbVhwSjBBRXM1OEVPcnFoakttd3BZbDRPNUNEV3NOSzA5QUNmQUpscThrT1dRT2VBaFhYQ0lCcm84Y1VJNFV2Nldz?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "화재",
     "추락"
    ],
-   "published": "12/07 11:10"
+   "published": "12/08 12:30"
   },
   {
-   "title": "충남도, “12월에는 산업현장 화재 주의하세요”",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVejNibVY0OFhRYUJ5aV8yeGJwSEd1V29tSWVBT3Y5LWtHci1uQndqak54clJtYmktZi14X3hHV2dMMW1zcy04WjF5MmJZZVRqYmtMaHc0bHBzSDlUZUxqWFJMSWRERWRfTHc?oc=5",
+   "title": "'16층 추락' 난간에 다리 낀 70대…버틴 이웃, 구한 소방",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92bWVld1o2NzU5aVhTclR5RzVINlJZWnVkVHEzTmt4VUVUTmlmeGtBUEtQWjdvT1lVUDVGZnI1Xzc3VHFxeFhMT3pCcUY5dXpLRjFNOW1fUzVUWjRYVmZpUdIBeEFVX3lxTE0wY3F0UlFqdExnOG9DelhBTVRaX3dLNXcwdGxzT0dmeV9ubFQ0QWJzdWd6d0F1RkFxRVI5WGpwUmZNV2xkR2hJczMwMi1GMFhTM0ltQ19TeW1zaHFhODhwLU9lTHRaaUQtZERjeDhyM3pyQlo5U0NSRg?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 10:47"
+  },
+  {
+   "title": "'강풍에 밀려 테트라포드 추락' 40대 엄마·4세 아들 구조",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aY2daVlFoakRsbVM1UjVVSjhwVkpqaGhOd3NjcFJvaVh6UXNYcUhBM1F0Y20tMVJ1d190cGM5dHdpOTdPUUZ6YndxSUFVRllQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 09:51"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "해남군, 교통사고 사망자 증가에 고령자·농어촌도로 안전대책 강화",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QdUVhTGFWbTNyUF81TU9MVk9GSWlLVHphQVI0ZE1pMjdDcmlPekJfTlRDeHdBSG1BUkIyWEVBcGVUS0NwNTBGUmJLQ1VjVHpsQ2h1WEFnZUxSQzQ5V3VEQTdwNkg?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:43"
+  },
+  {
+   "title": "건설 추락 예방 제안 8건, 5억 원 미만 현장에 닿으려면 필요한 것",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3UE4zQy1aZ0FIVDVwak1fdW14U1lfUnVmbjlCNDZ5TXhKWGF5LVJOTFVJQnZvR2UyZW9mZGpIb2IwcVFmay1qUWlEYXBOZkFHSk1oV0N3b1Bmczh1cGJpNjRZMV9rOXloU1RkZVNIb9IBb0FVX3lxTFB3UE4zQy1aZ0FIVDVwak1fdW14U1lfUnVmbjlCNDZ5TXhKWGF5LVJOTFVJQnZvR2UyZW9mZGpIb2IwcVFmay1qUWlEYXBOZkFHSk1oV0N3b1Bmczh1cGJpNjRZMV9rOXloU1RkZVNIbw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 11:39"
+  },
+  {
+   "title": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoXy1rS2F2OTNEN0lMWVc0WHc0Sk5PN2ZxTUFWcHBkbFVNaHVyLXhyeUtkOU5VTW1jWmhOUGdOaDlWbEVZSk9TcnNIdXlFMHVrYzV6SkJVMFdJVHIwRmlGQmRfcVJXcEt0UTh4SE1uWQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "추락"
+   ],
+   "published": "12/08 12:30"
+  },
+  {
+   "title": "울산 아파트 주차장서 폭발 사고⋯수습은 피해자 몫?",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETE9DeWU1aHZWd0o4R1VwV3N3NEs1aURqV1Z0MTROTjg1aWlzQXFGeUJEMmIydzZyY0RIcDh2UnZ4VGdoSHVUaXBYMnNJejhVTEs2a1E0al9zWUR0WXcxdzU1WmM?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "폭발"
+   ],
+   "published": "12/07 17:37"
+  },
+  {
+   "title": "사망사고 잇따르는 태영건설… ‘취임 1주년’ 이강석 대표 안전경영 ‘흔들’",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSdIBb0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "아이에스동서 계열사서 외주 근로자 사망…노동부, 중대법 적용 여부 조사",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MzFKLU9jR0NLVkczeWN4UFdnYm5rb3dESGR5dkw0dGtHNEFLX1Q4OVIyUm03Z2ticEp5UXlvZXdjR0l5TXVQTmpaSkMyelMwOVdrc2RVSWZEMjVIbHFRczRUb2pYVGFSRnI2OGdad2M?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 16:32"
+  },
+  {
+   "title": "태영건설 새만금 공사 현장서 노동자 사망",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybXl5WndzMUpKSmpJb3lxLUJaZnNuVzRkTUROQXg2RzFKZ3RlSUtLS3NtOTBUMUJLQ25yTHNmNXk0WUJsY0xhMGhndG5NcEN0dkUzZlVIcEZOdkFmQWlNS3VMcFZqbnVDMmUwN0JNeldSX0k?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 15:49"
+  },
+  {
+   "title": "사망사고 잇따르는 태영건설… ‘취임 1주년’ 이강석 대표 안전경영 ‘흔들’",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSdIBb0FVX3lxTFBFdng5T3lHT0xhMlg5THZBYTV2dE9yNFBZX2VqcGJkQVVuVXg2UE01THNra2Y3MzB6aDhuZUFFR2RqbkxKU2tLZ0JhZG1qX1N4R05HU2FtSWd0NUFLV1pCT0hRY3RsT3FNT3pteTNMSQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "김태승 코레일 사장, 사망 2주 만에 낙동강역 탈선…교수 출신 사장의 '현장 리더십' 시험대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtc2xuWi1odHBjS0xZZEVCOFZFc2l6c2taMUkycldCRnFmQVphaE5Rek9vblAxTHpaX19GQXctUmNPelpTeXF4NjBEV3NKZzA3ZmxCWVBGR0Q3X1hPRnZQWTdpdlJxeG9helhr0gFrQVVfeXFMUG1zbG5aLWh0cGNLTFlkRUI4VkVzaXpza1oxSTJyV0JGcWZBWmFoTlF6T29uUDFMelpfX0ZBdy1SY096WlN5cXg2MERXc0pnMDdmbEJZUEZHRDdfWE9GdlBZN2l2UnF4b2F6WGs?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 09:15"
+  },
+  {
+   "title": "특별감독서 117건 걸린 석탄부두서 또 사망, 저류조에 빠진 30대는 3시간 뒤에야 발견됐다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qbG0tazNJRExHUGZYVmxCeWdDTHNLRk5GWEZuNVNfajhrM3hfb2Z5cVFjNlZUaTg2VEVrSUdzVjlwMXB1TmZsTUU3UnFuLWpVcGF5aENaNjhiU3dvdGFwTVNzR0lfeDZza3g00gFvQVVfeXFMTk5zRjhEeE04U090Q3plTHFndkhPOERLQTdJT1BZVnVzX3d1OVVHQ09hZ2hkUTJOQU1CaW1NUTBra29EUlZtTWJhbkhyaHNKeVM5eGxiTURRWERzU25lcXo2LVp4RVJHRi04R2Y5NUpr?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/07 22:42"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "6명 숨진 부산 반얀트리 리조트 화재 삼정 대표들 1심 징역 7년",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lQlBRbFl1dVVEbU1pNk1Jemo1SFVhdFRXV0E3M0dsTHhvZVY0Yi1kcnplWlVpbjNWMWZubUttOE5XMnNyU1Y4YlpvT3l6ZFlfa3BTR256SVRiOTJvaUZzSlFRanNYVkFuQlhRNzUwYmtCYkk?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재",
+    "숨진"
+   ],
+   "published": "12/08 14:06"
+  },
+  {
+   "title": "도봉소방서, 아파트 쓰레기집하장 화재 신속 진압… 인명피해 없어 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBtbDM0QTVuZjFlTk5YQlhNTXF2czBmcjNqNVdYNWl1OGdkQ01iRlRMZEVkY2Rqc3VNTGUtNW5JQURseTZH?oc=5",
    "source": "구글뉴스",
    "hits": [
     "화재"
    ],
-   "published": "12/07 04:32"
+   "published": "12/08 11:30"
   },
   {
-   "title": "중진공 부산경남연수원, AI CCTV로 화재 대비한다",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyWHFDVlJjUURYWVNia1ZDSlNVQ2dIbndTRnJaZUpLc0VxTVBGWWVxVDkxbml5SVp6Yk0tRk9BMGtLaW1SaFVYN1JTc0RvbjlEaGE5Mzl2dEF6eUs5YzlaUE1tRG9lQ2ZXQmc?oc=5",
+   "title": "거제소방서, 겨울철 화목보일러 화재 예방 안전관리 추진 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNZzJXZmVHdW82eUJkRWQyemU0MmFPNXBvSDRCYlFKNE9XNXlXMDN6am1weXhNNnY1c1pFbFFVM0hvZWJv?oc=5",
    "source": "구글뉴스",
    "hits": [
     "화재"
    ],
-   "published": "12/06 17:58"
+   "published": "12/08 11:30"
   },
   {
-   "title": "[Biz포커스] 화성산업진흥원, AI로 산업재해 막는다…‘산업안전진단센터’ 2027년 구축",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoblU3WWpRdkU0ZkVUVEhqWEphRjZRN09NbnRvQWxSNVE0LVk1eGNpZlBobWp3QnVDb1JKVDJreU45US1URWVqTmdudllJblFDbDN3dkdyOC02UEgzNDdoLUFMVS1BMXFYVm4wWA?oc=5",
+   "title": "서울 마포구 아파트 10층 화재… 주민 61명 대피, 인명피해 없어 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fVF96ZUhlRlBWS19EbWxWRHZiQlpPMkYzanJHZEFqWHhPbk8ycFRCV0Q3UW1obEpSa2xyZ1hVX0VVeUVMcHc?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "산업재해"
+    "화재"
    ],
-   "published": "12/07 10:35"
+   "published": "12/07 19:24"
   },
   {
-   "title": "기업별 산재 사망·처벌 이력 한눈에…'중대재해 감시 플랫폼' 공개",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQUszVjA1ckdVZ2wyZGpfQklkak1Id0JiSk5HRkRLY1FpeC1hSXJMY1NiY2lhUG1qTE9FeXZ6R3JPVlFpVFVUS1VYcVBJLURIY0h1RnZFa2hYUE8tY3ZHcDliOE9ONzBzZWtfQ05R?oc=5",
+   "title": "경기 오산시 휴게소 주차장 차량 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02blc0S04wWGpzUWRybkZFUlNGa3k5LTVpSE11SkJiQWpvUkVlT2xKS0pvZEZDWmpydVR1NkJxRXdEbmU0blE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 19:24"
+  },
+  {
+   "title": "하노이의 한 신발 공장에서 대형 화재가 발생했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tbGZNckllY3JPSDRzNk5zeTE3WExxUzhvUTczeEMzUTE5VDZTU0tmei1PMEFNeEJGVk5DYmlDT0V6OVY4NkpkdkxrMnRERWhybU9yQlB2b285c3p0ei16SThxaXVjcEUtdld5NlNvMV9VY19LNzloVnZka29oRFk?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 17:03"
+  },
+  {
+   "title": "용인 기흥구 상가 화재…대응 1단계 해제 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80NXlFZ3o4LWtfMEhJZ2FxYmVENWhLZWNuV2trT2s5SEdJazAtenc4MWhKa3p1eG45dXgxREpqZ1p4dWIyNEVGWVhHaw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 00:45"
+  },
+  {
+   "title": "용인 기흥구 상가건물 화재…인근 확산 우려에 대응 1단계 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56RmtxODA4Vk1IWUdXMV95VExZNEtGaGVhTWYtc3QyaEV5NjZLV0xiSV9Ib1ZZYW5kZWEzWDhsMGlmazFmYlRiRWQxUQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 23:00"
+  },
+  {
+   "title": "성북소방서, 겨울철 난방기기 안전 사용법ㆍ화재 예방수칙 당부 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9MRVYtdVo3eXlvanRpelNsODgzUlpGT2xQcG40QURLa1VhajR0eXcxNkNrY0l6MVVzM2xPcnlnb3NackpB?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 10:36"
+  },
+  {
+   "title": "사천소방서, 전기차 폐배터리 화재 예방 안전수칙 안내 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0VU80bXU3d2cwdzh5SGNqYUhINWJ5XzV5NEhjMWY1V1RFRDV5eTF4N2ZreWFucXVqQ3lIdVpGcERiYmlP?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 10:36"
+  },
+  {
+   "title": "춘천소방서, 수변지역 5개 마을 대상 화재 없는 안전마을 조성 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9vUzk5TE5TZnBDVGd1aUVmQjkzSklsQVJod1VURlluSndDS3RqS1RZblFQdVI5azJsNXlWQkZsVUZ6QlZu?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 11:00"
+  },
+  {
+   "title": "[119기고] 헐거운 전기단자 나사 하나의 경고… 전기화재 예방은 ‘단단한 조임’부터 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1maHFURXl2VjNlVmpyMTkyMkpmalNjT2FjbWk1d0dDZkRfM2UwU1paUThlbUlmZTQ1MEt2TWh5NjRPVHpG?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 10:36"
+  },
+  {
+   "title": "경기 이천시 상가주택 1층 오토바이 수리점서 불… 2명 2도 화상 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HQ05FTmpUVDNDLWV2dUJjeUZCZDIwbGJpYVBoQ2dKd3hLY0hwajZaWFc5dGI1SzEyMVRRdGNrLVFuOWtDdmc?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화상"
+   ],
+   "published": "12/07 19:25"
+  },
+  {
+   "title": "서울 서초구 5층짜리 상가 3층서 불… 21명 옥상 대피, 2명 경상 - FPN-소방방재신문",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ieWVBMVNMdGhrR0lZU185YzNoZndXd01SMU5ZTV9MalhyUGNSX2x6S3lGVTJ1blU3Q0lnVUpoV01pREIzZ1E?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "경상"
+   ],
+   "published": "12/07 19:26"
+  },
+  {
+   "title": "화재보험협회, 충청남도 소규모 음식점에 안전물품 기증… 화재안전 강화",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJNGhBTHh4NkJoRDFLQ1N6dzQ0RlZwVnBHRXlSdnp0NjJjMnc3OU1tYVhDV0l0LVJHeUNBYlpHaWx4NGFrUmp4WmZuckZSb2tGRHlBNVBpcm12c1pzd2w2cEJPWndBSEx2S0FF0gFvQVVfeXFMTW9JSGxGcFFOc3ExTEtBc0M5bFhQSkFHMC14djVtb05oOFJoSi1mZFhfaGNNbGtqNHI5bV90UVF4TE80ODNZRmdzb3BTRWdmZXUzRmdCRDRsYWVGNFpWOWdZdG9JcWJDUlFIX1VzLVFz?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 18:54"
+  },
+  {
+   "title": "서울 서대문구 단독주택 화재로 60대 남성 숨져",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRktUTWhXUHVjRkd5VTkyWW50T2haNEZLZThSYnlLcXRldGZzSTVEcnpqd2d3b2VxTnE5OG0wU3NSanJkRk9lMjM4RTh6YjFKaFVQMlBobmxxZnlkVTFXeDFkT2FMdw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재",
+    "숨져"
+   ],
+   "published": "12/08 01:18"
+  },
+  {
+   "title": "고향사랑기부금 감사 받던 전남광주 공무원 숨져",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OcXpqbTJUYWhZUGNfeEo0ZTNSY0J5ZTRLWmhabmVaX3BOVktwNkZ6a0V0Y2UyaFgtVDNzN2RfVnZMRVNkNmRNckdkUVkybjhMcW1FZGVmRExjaFlnODhzZndxUTBpNm5vUkw0MzdNV3JFMmM?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "숨져"
+   ],
+   "published": "12/08 08:55"
+  },
+  {
+   "title": "용인 상가건물 화재, 오후 8시 58분 시작해 오전 4시 완진 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VSXpzRnpvanJEUHBSUjkzRmhCbW1WemhlV2VfZzBkMy1SUWZUdW5ZOFo2Sk4tNWZvWE80YkN6WmE5dFpiY19TeTUtZw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 07:41"
+  },
+  {
+   "title": "오늘 성수동 자동차 정비소 화재 보면서 드는 생각 (기름 화재와 이격거리 문제)",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DU292VTgyMEp3Rl9GZkJUVVBnR0xKMl9OS0lmMTNuZmMtU05RdkI3QTFkYk5MQmFoTGw4OTAwWnJ1M0thaV9kYklRZWwyVW01RnVyUXRn?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 18:28"
+  },
+  {
+   "title": "후반 투입 오현규, 2골 1도움 폭발 '평점 9.2점'…감독 \"교체투입 선수의 이런 기여는 모든 감독의 꿈\"",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4YUVSa1Q1c3FIQzJkSmE3aTlnTTh2RElmeEFpdGJXX3RzUnVWNDJTWHY1aFhrSXduc04tS2JpelM1ajlwblVCeFgxelF3djU4MXc?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "폭발"
+   ],
+   "published": "12/07 16:52"
+  },
+  {
+   "title": "화성소방서 화재예방과, '경기 창의 예방행정대상' 우수부서로 선정",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bXk5bmJHSjhYbFdKN1pmOU1mWFRsNEtlbm1SOHUzek5kR0puVGJKVXdkMGh1cXdnZjNPOTgxUzA4d2FrUkIwRmtlQkJMY3lrQzJlZXB1b2U2OXdjLUE3VDFSdVA?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 14:23"
+  },
+  {
+   "title": "화성소방서 화재예방과, 2026년 경기 창의 예방행정대상 우수부서 선정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04WkVSWUxYV2s2dnFpYU9pYTZlMXdQbVBwd1g3bUVUOFMycFFuYUM3bzFPd2Vob2p2c0cyVzNjcm5fek8wLVRmTF9SNUFiREZLS29HbG9ISmtsLXBWRl95UWFzUnhiUHdZeXhDbA?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 12:06"
+  },
+  {
+   "title": "충북소방, '겨울철 안전대책' 집중 추진…화재·자연재난 종합 대응",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OajBqcDB5eDV4M3M2U1lpNEYtLUQ1RU5OYlpjQndWMGgzankyT0lrTXNpQUpOaE9icThCZ0hsUVI1dE00Qld3Y0VCY2lQOElsY0V6M05aZkVoVXA1cDNBX0MzUWNPZzFOdkNr?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 14:39"
+  },
+  {
+   "title": "[현장] 광양항 야적장에 '폭발 위험' 알루미늄 폐기물 2천 톤 5년째 방치",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2cTZKVkJDZTRqMFE4YVlkZUFLdzNnQTR1UGxzR201dDRIWXpEX0d2NElXazhQWUgyR19GeTNHaGJPdF9SVWdMbkdFeWtHUUxKSkpHc0NYaGdSakRoeFFoOVB5bGJIRVNXYmJv?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "폭발"
+   ],
+   "published": "12/08 09:22"
+  },
+  {
+   "title": "화성소방서 화재예방과, '경기 창의 예방행정대상' 우수부서로 선정",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bXk5bmJHSjhYbFdKN1pmOU1mWFRsNEtlbm1SOHUzek5kR0puVGJKVXdkMGh1cXdnZjNPOTgxUzA4d2FrUkIwRmtlQkJMY3lrQzJlZXB1b2U2OXdjLUE3VDFSdVA?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 14:23"
+  },
+  {
+   "title": "화성소방서, 물류시설 화재예방 성과 인정…우수부서 선정",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tSmxCaUQ5ajZxZHp5elVfMFoza3lwSDNTMlRBbU9XM0ZqbHd2bTNPendsbXBiOWY5Ulk5UmpJYmRqWEN5R254eFM0ZGRULU5UTDUzOUI5Y3dpWG1GX2pVMkJndmVpT2lIQnJ0THRjUlQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 15:04"
+  },
+  {
+   "title": "화성소방서 화재예방과, '2026년 경기 창의 예방행정대상' 우수부서 선정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjSWw1THhxcVJQOUNQSHRmRVJReUZmWVFabE1Kc2RwbmhkT0dya0RZaGNLeTg1cHlsMjFsU1JueEhEeS1hMXg1Vk4yWWxFV0FrRFQta1RHdjQzLXFCRkN5c3Nza1JiQQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 10:41"
+  },
+  {
+   "title": "충남소방본부, HD현대오일뱅크 대형화재 예방 현장점검",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZWxTY25tMmJtWnNJdFZMQ2h0dkllNEozNHJmcFNLUlJRMTZDQWJfUXRhQ1l1YnNGTVNPeXdwM2wydG1SLWFYQTNpYlRRT3FWaTlLc1ByZWtQWFZCU2tlQUNNQThxQmI4Q3E1SzZKVHo?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 09:28"
+  },
+  {
+   "title": "충북소방, 겨울철 주유소 347곳 화재안전조사 추진",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zdlUtMnJTM0hWV1ExNmNiYXloYzZMUWxsTVlZeUhTTVlfWEJNWC02TndMZnVHTVZPOTRHVDBxZ08tX1ZHZ1BRQS1DZjFnX0pYUHVCWFpST1RNRl9CMGl1SUN1Umd3eUtqVDdJ0gFuQVVfeXFMTm01S29FaDl5V3laNkVqTjhGd2M3YzJtS2Mzc1VVN3Y1OWlvYm5za2ZvdHNkVndOeWMtbVJCSW1vdXVsWkRDZWllVXVEdUtpSmtpZDA2S3dFbHpZUENmaUpTVUllcGo2NVlwMnJQZkE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 17:03"
+  },
+  {
+   "title": "화재보험협회, 충남 소규모 음식점 화재안전 강화 나서",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45eEFBS1JFX21pYnJiQWcxa0ZVLVRyWThxUW0yejZKNnFpNmpENFUtRE1YMGVzTWk4VjRfUTVTb1k4S2hRLVRvTlVEVkdHbFUyRUE2NE83QnZPV1AzWkhOSTNlNzRDS3lJSUZR0gFuQVVfeXFMT2gxSjlraUljbWR4OEZibjBJeThIUl85TjlCUkRQM1JHLXRDM1VydTdadHZxT0JUbDM1M3BFRW5fSXVTY25PMTE5Z3EyTDQ1QXNtaHMxMHAtMkdZZWs5NDhRdGJMYjFyVFBDMWtWZXc?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 17:03"
+  },
+  {
+   "title": "용인 기흥구 상가 화재…대응 1단계 해제 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80NXlFZ3o4LWtfMEhJZ2FxYmVENWhLZWNuV2trT2s5SEdJazAtenc4MWhKa3p1eG45dXgxREpqZ1p4dWIyNEVGWVhHaw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 00:45"
+  },
+  {
+   "title": "용인 기흥구 상가건물 화재…인근 확산 우려에 대응 1단계 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56RmtxODA4Vk1IWUdXMV95VExZNEtGaGVhTWYtc3QyaEV5NjZLV0xiSV9Ib1ZZYW5kZWEzWDhsMGlmazFmYlRiRWQxUQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/07 23:00"
+  },
+  {
+   "title": "수원특례시의회 이기범 의원, 화재피해주민 지원 근거 마련",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5Ty1xV0huVTJhSEYyNzd4VjBKVVlNblhNdTljNGhWSjZKNW9YRWkzdklCdGhCaEJhbHhGdTV5RTRNdndQbTVNajE2OGlINFdVS1pBT1Ezb0xQSnZRU09DNW1Hb19GQQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "화재"
+   ],
+   "published": "12/08 15:10"
+  },
+  {
+   "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYWd6TlR5LTJjVllsSkJWeU9IZ0xKUF9vNkhHUS1hRFhWWEN6LTBnYmw3ZHdPUHRkV2JodURtaWV1Tk1IbHlJSWpWTTZ1Nk1heWJ6NVBsd29udE1GcnJGNXFQaXRoSmJfVWNrNmdPV0PSAXRBVV95cUxQTXU1WGl5cjZSbzFya3BUREliaFh4dlI2YjBtaDBtU2JJUFFqdFM2LXJjdUR3eVpmQWpjUGJKZy1NWVBtenE0UWVqM1FCQ3NWeFdwV2tQYnF6dXRhQUZROGY4c0ZpcHlHMjFXbFBwQzRkSGNJMQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/08 13:49"
+  },
+  {
+   "title": "특별감독서 117건 걸린 석탄부두서 또 사망, 저류조에 빠진 30대는 3시간 뒤에야 발견됐다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01SnZOYVFnN0tZUVJjMzZZQkh4dzg0MzhXNGFWcHg5RFhXdzd1Zmc2bHpsYndTZk9tVXgwUEhBa04zWkkzU3pLdFB0N1k5NmFKdkU4NkNuNHRERmlQVXM4b053V3dHd05zbWdpZ9IBb0FVX3lxTE5Oc0Y4RHhNOFNPdEN6ZUxxZ3ZITzhES0E3SU9QWVZ1c193dTlVR0NPYWdoZFEyTkFNQmltTVEwa2tvRFJWbU1iYW5IcmhzSnlTOXhsYk1EUVhEc1NuZXF6Ni1aeEVSR0YtOEdmOTVKaw?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "사망"
+   ],
+   "published": "12/07 22:42"
+  },
+  {
+   "title": "반도건설, 통역 안경 도입…중대재해 8년 제로 도전",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ua1JWOWVYcVdHUVgzRnNTZWVUYmo5c1B5cGw1eFFfSmdhdWRYY2s2REpQeGUwUXV3Sk5ZblIzdmpTOWdGRHFmOFpXdlVBU3o4WmVr?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 12:51"
+  },
+  {
+   "title": "반도건설, 중대재해 ZERO 8년 목표 달성 눈앞… 협력사 및 외국인 근로자 소통 강화",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa2owcnAyMVp3SjJVWjNCalRYTWZhZXpnYXhEbmRKYi1iSHNvTjIza0YtNGdCd1RiWVBkTlJGYldWVGpsSTdsLXVESlBKc3BpanBtbkNTX3pRaHk2RDVHNkl5cWtDd2JC?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 13:24"
+  },
+  {
+   "title": "반도건설, 외국인 근로자·협력사 안전관리 강화…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXR3M0V0tkdGNuR3dvYTU2U3ZJVERfSG1IZ2pxT09TcGVSanliR0dTVTlMcWl0X19SYldzalBCMnhvYVBXR19DZUtlZ1QxV3ozM0wwaFpXMmRXUQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 10:39"
+  },
+  {
+   "title": "[뉴스워커_반도건설] 스마트 안경으로 외국인 근로자와 소통…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsTVF5VXZ0UmtyY1EyNExCbUZvcV9xOUxES2NWYjR0dWhYLUUyLTY4d0lYMXp2NDUtRmxBTGtKd19nN0xmRFozYzF1ZTBUMDNKUFYtQzRSdnJBYm9LSC05LUJWWG9uaE9sR2xLOFJISVjSAXRBVV95cUxNY1YzdEdYNUNMMWJOdVYyWXU0YUFPLVZzV2Zsek9JODhGaEQ1X1IxWDBXYWt3MUtVMnBGRzBxcVduWjNIZUgtdUh5WWxLOU1tTmtlcmEweDNoYnRnY2RiRGxTZHgwdU8wbzkzalAtZHp2cVp0VQ?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 15:20"
+  },
+  {
+   "title": "반도건설, 외국인 근로자 소통·협력사 안전교육 강화…8년 연속 중대재해 제로 목표",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nRjdsQ0RmcjNHcTBYaDJQOGdIV2J2cGFjNTRHN2Q1OS1CSzhSaEtSYW5rMllZNkNGTVlHS3NnYldEUDk4Y3dXS1dhZWpsU2Mya2EzYXVHbXBDZDU2bmJsYUlqc2ZNTkVkbkZ2VnNIQU1na1JHU0w0SkpB?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 11:02"
+  },
+  {
+   "title": "반도건설, 중대재해 0건 목표 코앞…외국인 소통·협력사 안전교육 강화",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMzB6S3F0MVBhelZkNzlQSzc0VUljNm1xZkdiTUNuRWJaWlhXTkIwS3FkeFVzX0pfRHlNWW1rMjc1RHlONmttb1JNMzZETVpRMXNvWFJIQzNVUdIBWEFVX3lxTFB5Y3NUVGpYRkNWWjJ5bEtfUS1QaXJhdTA3SGNEYkk4VEJzdXhsSlNwNUlEOXNESXhyN2dYR1hHSTRNVS0tZDJZUHhkQVNHNmVsbXFFTEhBdXE?oc=5",
+   "source": "구글뉴스",
+   "hits": [
+    "중대재해"
+   ],
+   "published": "12/08 11:25"
+  },
+  {
+   "title": "태영건설, 새만금 신항 진입도로 공사현장서 중대재해…1명 사망",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51b0JIS2htT20xTVJER2d0RG1pejhncDgxdnhXNEdzT2NnNWkyemRuQlcxelJrUkpENVVpRXh0MlBVUnItRmE1SGdYMVNkelk2MkczMHE5Vno3bHMybDJtR1Z2VENtY01aSFlfZHlRNVluSWxLNnlQOHc4Yw?oc=5",
    "source": "구글뉴스",
    "hits": [
     "중대재해",
     "사망"
    ],
-   "published": "12/07 00:50"
+   "published": "12/07 18:11"
   },
   {
-   "title": "홍성순 의원, 양천구 ‘중대재해 예방 및 관리 조례’ 대표발의",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CcVFtem5QRGlfTFJKWlpWajRMZTBtZzU5SkFyajY2UFlGQmh2TEsycldCbkhyMXJJX3RXaTBoWHp6cng3cVp2OThGR2h2dUxrbXBlNmNWc0FZdG1oSThXcWdhcnRCQkFGSnUw?oc=5",
+   "title": "서왕진 의원, 중대재해 ‘회장님 방패막이’ 방지···중처법 개정안 발의",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWW13MTVFRk15ZG8tN0V0VnZmXzBGYTNXVHM3bGdheS1CRGg2V2FBelZjTTlnOTBwU1dxTlV6bnA4MzhiUWlnZWxtMmpuakExdU1CZ3NVblFQUFlQWURXTWxxRF9QY29X0gFsQVVfeXFMUG9lTmhPZVN0TVN0bEN1S29DMXlNT1NhcEhJalVnOEtTY0EzeTBXWUhIbFBwd3Q1TW5yeXZMWmllY3ludGZlcnZmY1BFX2xYNm15SDFXaDFZWnE1YWFXbVRzM0NzaWpKbC16RXhM?oc=5",
    "source": "구글뉴스",
    "hits": [
     "중대재해"
    ],
-   "published": "12/07 11:33"
+   "published": "12/07 17:21"
   },
   {
-   "title": "[정상민의 프롭테크‘썰’] 사고가 나기 전에 AI가 위험을 알린다면…중대재해 예방도 AX 시대",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTJ3dGVONng2X1I1bUpnQTVRbEJQSk9YZFY4dnE3S0pOenVkS2FvUzk4eGFydy1vakJwVXhoem1lSE1ON2dJTTFCYkZabXhiVkxSWmJCTE5LdTR5ZV9jeGJldHg3RnN0Mk5RRS1jSDFOR2RkUTNZMTRiaWplem5nQ0xtVmY?oc=5",
+   "title": "아이에스동서 계열사서 외주 근로자 사망…노동부, 중대법 적용 여부 조사",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MzFKLU9jR0NLVkczeWN4UFdnYm5rb3dESGR5dkw0dGtHNEFLX1Q4OVIyUm03Z2ticEp5UXlvZXdjR0l5TXVQTmpaSkMyelMwOVdrc2RVSWZEMjVIbHFRczRUb2pYVGFSRnI2OGdad2M?oc=5",
    "source": "구글뉴스",
    "hits": [
-    "중대재해"
-   ],
-   "published": "12/06 15:50"
-  },
-  {
-   "title": "은평구서 쓰레기 수거하던 30대, 청소차량 끼임 사고로 숨져",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLU1wcDNIZW5MUkdRS1MwOC1FczZQQ1R0UDVYLWt2TFNCZTl2VDBRZlVJd1RuZHZndFVQN2xsWm1uWk9LakdfTkFoSHhaR3J3MUhCN21LVjhraHVSM0NqVkJOSjFPOXpsaGtWcWstTEluTC0wZlBwb2dlZ3FvcUhJQg?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
-    "숨져"
-   ],
-   "published": "12/06 15:17"
-  },
-  {
-   "title": "[안전한 일터] 도장 끝나기 전 크레인 시운전…발판서 작업하던 노동자 숨져",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ZkxPTC1meFVOaG1iUnhNOGhkeWtvU3FCdTItdWxjNjhQRDU5NG9YVjZkT0paX2tQVjlGUlRwYzVZbVZ5anczSjRyYnB1eGFJeF9FNVVQejZnNnFaQWo3aC10SmJrTUdMVzZYV1JBYUY?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "숨져"
-   ],
-   "published": "12/06 13:40"
-  },
-  {
-   "title": "[정상민의 프롭테크‘썰’] 사고가 나기 전에 AI가 위험을 알린다면…중대재해 예방도 AX 시대",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTJ3dGVONng2X1I1bUpnQTVRbEJQSk9YZFY4dnE3S0pOenVkS2FvUzk4eGFydy1vakJwVXhoem1lSE1ON2dJTTFCYkZabXhiVkxSWmJCTE5LdTR5ZV9jeGJldHg3RnN0Mk5RRS1jSDFOR2RkUTNZMTRiaWplem5nQ0xtVmY?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "중대재해"
-   ],
-   "published": "12/06 15:50"
-  },
-  {
-   "title": "은평구 '쓰레기 수거' 노동자, 청소차 끼임 사망",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16UllwV243NVBrOWF2Q3htYU9kbkRnY1VMdXlXNG5XYldWd2wyMk1TbVVfM3JjSzZqNlJJaDVHMms4MVNCVFZQY1ZNbXQxZGVXTlpwZzJGNUFUTzc5ZVU3VnVmZGx2VzNla0tjT2g5Y9IBc0FVX3lxTFBoUjM3NmdPSUpGTmlfaGxrTllOVW5GR3VWYkFkOUprNWFTWF80TVVHanF5M0l6MTNSUlZVQ3F1bnhfc0FLU2VOQXBqTWdzazd0Tk9xdGk4R3JnSWJVeF9JczRBSFpEcU00V2RSNUowdWJ3Z3c?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "끼임",
     "사망"
    ],
-   "published": "12/07 08:37"
+   "published": "12/08 16:32"
   },
   {
-   "title": "홍성순 의원, 양천구 ‘중대재해 예방 및 관리 조례’ 대표발의",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CcVFtem5QRGlfTFJKWlpWajRMZTBtZzU5SkFyajY2UFlGQmh2TEsycldCbkhyMXJJX3RXaTBoWHp6cng3cVp2OThGR2h2dUxrbXBlNmNWc0FZdG1oSThXcWdhcnRCQkFGSnUw?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "중대재해"
-   ],
-   "published": "12/07 11:33"
-  },
-  {
-   "title": "은평구서 청소차에 밀린 30대, 앞차 적재장치에 끼여 숨져...노동부 중대재해 조사",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKbmVveEVpcm1FTHN4VnowWXRMVjhGamZ4Rks3c1F0bjNrc2JLRS1rVmlkZ2pTT3hkNU5MVmFHZW4zRGF4T3J2aHZNN2tPVVhDU0hmNlY5UXpBeE80NDREVmxHN1pleFhCLUgxd01CR0Q?oc=5",
-   "source": "구글뉴스",
-   "hits": [
-    "중대재해",
-    "숨져",
-    "끼여"
-   ],
-   "published": "12/06 13:10"
-  },
-  {
-   "title": "성수동 자동차검사소 화재로 연기…인명피해 없어",
-   "link": "https://www.yna.co.kr/view/AKR20261207071000004",
+   "title": "어린이집서 숨진 원생 유족 \"진상규명·모든 CCTV 열람\" 촉구",
+   "link": "https://www.yna.co.kr/view/AKR20261208133300054",
    "source": "언론사RSS",
    "hits": [
-    "화재"
+    "숨진"
    ],
-   "published": "12/07 11:03"
+   "published": "12/08 15:42"
   },
   {
-   "title": "[기자수첩]충돌하던 여야의 '깜깜이' 예산 순증 합의",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898458",
+   "title": "제주서 일가족 3명 숨진 채 발견…경찰 부검 예정",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900470",
    "source": "언론사RSS",
    "hits": [
-    "충돌"
+    "숨진"
    ],
-   "published": "12/07 11:50"
+   "published": "12/08 15:10"
   },
   {
-   "title": "동두천서 달리던 버스 화재…인명피해 없어",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898431",
+   "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900227",
    "source": "언론사RSS",
    "hits": [
-    "화재"
+    "화재",
+    "추락",
+    "부상"
    ],
-   "published": "12/07 11:49"
+   "published": "12/08 13:39"
   },
   {
-   "title": "충북 가을철 교통사고 사망자 전년比 34.3% 감소",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898483",
+   "title": "올해 교통사고 사망자 6.5% 감소…경찰관 18명에 특별포상",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900085",
    "source": "언론사RSS",
    "hits": [
     "사망"
    ],
-   "published": "12/07 11:35"
+   "published": "12/08 12:00"
   },
   {
-   "title": "동두천서 달리던 버스 화재…인명피해 없어",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898431",
+   "title": "제주서 강풍에 방파제 추락 母子 구조",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900135",
    "source": "언론사RSS",
    "hits": [
-    "화재"
+    "추락"
    ],
-   "published": "12/07 11:49"
+   "published": "12/08 11:54"
   },
   {
-   "title": "연천서 SUV 중앙분리대 충격 후 전도…운전자 음주 감지",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898351",
+   "title": "장흥서 음주차량 논두렁 추락 50대女 검거, 4명부상",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900028",
    "source": "언론사RSS",
    "hits": [
-    "전도"
+    "추락",
+    "부상"
    ],
-   "published": "12/07 10:56"
-  },
-  {
-   "title": "주말 울진 주택·창고서 잇따라 화재",
-   "link": "https://www.newsis.com/view/NISX20261207_0003898125",
-   "source": "언론사RSS",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 09:44"
-  },
-  {
-   "title": "경기 하남 아파트서 새벽 화재…2명 연기흡입",
-   "link": "https://www.newsis.com/view/NISX20261207_0003897932",
-   "source": "언론사RSS",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 08:37"
-  },
-  {
-   "title": "당진서 노상주차 22t 덤프 들이받은 1t 트럭 50대 숨져",
-   "link": "https://www.newsis.com/view/NISX20261207_0003897872",
-   "source": "언론사RSS",
-   "hits": [
-    "숨져"
-   ],
-   "published": "12/07 08:11"
-  },
-  {
-   "title": "서울시, 나라 지키다 다친 청년 사각지대 살핀다",
-   "link": "https://www.newsis.com/view/NISX20261204_0003896778",
-   "source": "언론사RSS",
-   "hits": [
-    "다친"
-   ],
-   "published": "12/07 06:00"
-  },
-  {
-   "title": "마포구 주상복합 차량 화재…소방관 2명이 비상벨 듣고 진화",
-   "link": "https://www.newsis.com/view/NISX20261204_0003896674",
-   "source": "언론사RSS",
-   "hits": [
-    "화재"
-   ],
-   "published": "12/07 06:00"
+   "published": "12/08 11:14"
   }
  ],
  "company_recheck": []
