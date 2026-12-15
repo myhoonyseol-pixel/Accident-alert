@@ -11455,7 +11455,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-15",
+ "last_heartbeat": "2026-12-16",
  "events": [
   {
    "ts": 1796783422.860916,
@@ -11478,8 +11478,8 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-15",
- "gpt_alerts_since_heartbeat": 4,
+ "last_gpt_heartbeat": "2026-12-16",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/16 06:44",
  "gpt_events": [
