@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  actions: write          # 끝나기 직전 다음 실행을 스스로 띄우는 데 필요 (아래 루프 끝)
 
 concurrency:
   group: accident-alert
@@ -70,6 +71,9 @@ jobs:
 
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+
+          # 다음 실행을 띄울 때 씁니다. 이 저장소 안에서만 쓰는 임시 토큰입니다.
+          GH_TOKEN: ${{ github.token }}
 
         run: |
           set -u
@@ -135,6 +139,18 @@ jobs:
             REMAIN=$(( DEADLINE - NOW ))
 
             if [ "$REMAIN" -le "$INTERVAL" ]; then
+
+              # 매시 7분 알람만 믿으면 GitHub가 상당수를 건너뜁니다.
+              # 2026-12-02~03 에 최대 21시간 감시가 비었고, 평소에도 8~12시간씩
+              # 비었습니다. 12시간 넘게 빈 동안 나온 기사는 수집에서 영영 빠집니다.
+              # 그래서 끝나기 직전 다음 실행을 직접 띄웁니다(직접 요청은 건너뛰지 않음).
+              # 새 실행이 뜨면 이 실행은 concurrency 설정으로 취소되지만,
+              # 이번 회차 기록은 이미 저장했으므로 잃는 것이 없습니다.
+              # 실패해도 매시 7분 알람이 이어받습니다.
+              gh api -X POST "repos/${{ github.repository }}/actions/workflows/alert.yml/dispatches" \
+                -f ref=main \
+                && echo "다음 실행을 띄웠습니다." \
+                || echo "다음 실행 띄우기 실패 — 매시 알람이 이어받습니다"
 
               echo "예정 시간 종료. 다음 실행이 이어받습니다."
               break
