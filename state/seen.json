@@ -12063,6 +12063,17 @@
     "지중해",
     "화순"
    ]
+  },
+  "fd75f92e84eaac2e": {
+   "ts": 1797486834.767211,
+   "tok": [
+    "방문",
+    "의장",
+    "작업자",
+    "정병용",
+    "추락사고",
+    "하남시의회"
+   ]
   }
  },
  "initialized": true,
@@ -12072,7 +12083,7 @@
  "last_gpt_heartbeat": "2026-12-17",
  "gpt_alerts_since_heartbeat": 1,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/17 14:38",
+ "gpt_last_status_at": "12/17 14:54",
  "gpt_events": [
   {
    "ts": 1797063924.013924,
