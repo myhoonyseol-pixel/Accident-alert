@@ -12277,14 +12277,28 @@
     "추가",
     "평택"
    ]
+  },
+  "3f16f82c6a153505": {
+   "ts": 1797545073.982486,
+   "tok": [
+    "16",
+    "구조",
+    "매몰",
+    "붕괴사고",
+    "선반",
+    "시간째",
+    "위험물",
+    "창고",
+    "평택"
+   ]
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-17",
+ "last_heartbeat": "2026-12-18",
  "events": [],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-17",
- "gpt_alerts_since_heartbeat": 8,
+ "last_gpt_heartbeat": "2026-12-18",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/18 06:16",
  "gpt_events": [
