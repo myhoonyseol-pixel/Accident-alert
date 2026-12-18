@@ -1,32 +1,5 @@
 {
  "seen": {
-  "f12aae69b9d38b23": {
-   "ts": 1796963422.495371,
-   "tok": [
-    "광주대표도서관",
-    "붕괴",
-    "엄수",
-    "유족",
-    "있는",
-    "조치",
-    "주기",
-    "책임",
-    "추모제",
-    "후속"
-   ]
-  },
-  "4047cf250ce06b45": {
-   "ts": 1796963422.497013,
-   "tok": [
-    "24",
-    "곳과",
-    "구축",
-    "물류창고",
-    "이천시",
-    "협력체계",
-    "화재예방"
-   ]
-  },
   "6912de4ada0bb37b": {
    "ts": 1796964374.206825,
    "tok": [
@@ -12714,6 +12687,88 @@
     "창고",
     "평택"
    ]
+  },
+  "ae795a2c13925161": {
+   "ts": 1797568543.715793,
+   "tok": [
+    "25",
+    "건설현장",
+    "분만에",
+    "서패동",
+    "없어",
+    "인명피해",
+    "진화",
+    "파주",
+    "화재"
+   ]
+  },
+  "e2bfc022f026f0a4": {
+   "ts": 1797568543.71796,
+   "tok": [
+    "구조에",
+    "긴급대책회",
+    "붕괴",
+    "실종자",
+    "창고",
+    "청북읍",
+    "평택시",
+    "화학물질"
+   ]
+  },
+  "a49d3249cc3049cf": {
+   "ts": 1797568543.719323,
+   "tok": [
+    "고립자",
+    "사망",
+    "위험물",
+    "창고",
+    "평택"
+   ]
+  },
+  "8b60baaae1fab1af": {
+   "ts": 1797568543.720732,
+   "tok": [
+    "매몰",
+    "모두",
+    "발견",
+    "붕괴",
+    "사망",
+    "위험물",
+    "작업자",
+    "창고",
+    "평택"
+   ]
+  },
+  "4c079ff1bb4ec32b": {
+   "ts": 1797568543.7222,
+   "tok": [
+    "경찰",
+    "고립자",
+    "모두",
+    "붕괴",
+    "사망",
+    "수사",
+    "위험물",
+    "착수",
+    "창고",
+    "평택"
+   ]
+  },
+  "0679238af5be60b3": {
+   "ts": 1797568543.72451,
+   "tok": [
+    "감독",
+    "공동대표",
+    "공장",
+    "노동부",
+    "멈춤만",
+    "사망",
+    "올해",
+    "이상균",
+    "조민수",
+    "중에",
+    "현대중공업"
+   ]
   }
  },
  "initialized": true,
@@ -12754,23 +12809,37 @@
    "reports": 2,
    "casualty": false,
    "co": ""
+  },
+  {
+   "ts": 1797568570.688824,
+   "when": "12/18 11:50",
+   "title": "이상균·조민수 HD현대중공업 공동대표, 노동부 감독 중에도 또 사망…올해 전 공장 멈춤만 3번",
+   "updates": 0,
+   "tok": [
+    "감독",
+    "공동대표",
+    "공장",
+    "노동부",
+    "멈춤만",
+    "사망",
+    "올해",
+    "이상균",
+    "조민수",
+    "중에",
+    "현대중공업"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2SlVuT29ua1EyN1VoOTlVcmowYm9FOG5WRGFpWjNCZmdVTC1pVnVndEtqdWpyTmtmMDFpNm9kckNwekt4QmRBajJkcndLeVhMbllnM21RNkwxZkUwMERhUXBSejRpQ0HSAWtBVV95cUxPTkd3NzVsZl9SX3Y3VDVoQW5nNnBEdFkzdnVBTXpONkkwT0pHYzFXd3RnSld2VHBtd2RuM2RXX3V2RTk4Q3BTMzNMWUZQTUs3WWdyNE04ZnYxVGktVkZOaUpmTG4yRGdFVC03bw?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": "HD현대중공업"
   }
  ],
- "sent_since_heartbeat": 3,
+ "sent_since_heartbeat": 4,
  "last_gpt_heartbeat": "2026-12-18",
- "gpt_alerts_since_heartbeat": 5,
+ "gpt_alerts_since_heartbeat": 6,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/18 13:19",
+ "gpt_last_status_at": "12/18 13:35",
  "gpt_events": [
-  {
-   "ts": 1797302127.463695,
-   "when": "12/15 11:21",
-   "title": "김포서 공장·노래방·폐기물시설 등 잇단 화재… 시민 안전 ‘빨간불’",
-   "what": "김포 공장·노래방 등 잇단 화재",
-   "occurred": "",
-   "updates": 0,
-   "co": ""
-  },
   {
    "ts": 1797302127.463701,
    "when": "12/15 11:25",
@@ -12905,6 +12974,15 @@
    "occurred": "12-18 11:25",
    "updates": 0,
    "co": ""
+  },
+  {
+   "ts": 1797568558.734895,
+   "when": "12/18 11:50",
+   "title": "이상균·조민수 HD현대중공업 공동대표, 노동부 감독 중에도 또 사망…올해 전 공장 멈춤만 3번",
+   "what": "HD현대중공업 공장서 노동자 사망",
+   "occurred": "",
+   "updates": 0,
+   "co": "HD현대중공업"
   }
  ],
  "gpt_silent": [
