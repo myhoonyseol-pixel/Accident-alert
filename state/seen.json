@@ -13054,10 +13054,25 @@
     "테일러",
     "한국"
    ]
+  },
+  "2552b7ed6cbb91a7": {
+   "ts": 1797631651.438496,
+   "tok": [
+    "개선",
+    "대덕구",
+    "대덕구의원",
+    "대응체계",
+    "대형",
+    "예방",
+    "재난",
+    "정창희",
+    "촉구",
+    "화재"
+   ]
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-18",
+ "last_heartbeat": "2026-12-19",
  "events": [
   {
    "ts": 1797559904.107699,
@@ -13119,9 +13134,9 @@
    "co": "HD현대중공업"
   }
  ],
- "sent_since_heartbeat": 4,
- "last_gpt_heartbeat": "2026-12-18",
- "gpt_alerts_since_heartbeat": 8,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-19",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/19 06:04",
  "gpt_events": [
