@@ -13201,6 +13201,19 @@
     "폐타이어",
     "화재"
    ]
+  },
+  "d8645e10c9fa8374": {
+   "ts": 1797656970.997981,
+   "tok": [
+    "보류",
+    "부검",
+    "붕괴",
+    "사망",
+    "사인",
+    "창고",
+    "판단",
+    "평택"
+   ]
   }
  },
  "initialized": true,
@@ -13270,7 +13283,7 @@
  "last_gpt_heartbeat": "2026-12-19",
  "gpt_alerts_since_heartbeat": 1,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/19 10:59",
+ "gpt_last_status_at": "12/19 14:09",
  "gpt_events": [
   {
    "ts": 1797457627.95916,
