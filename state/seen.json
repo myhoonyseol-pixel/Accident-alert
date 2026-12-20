@@ -12381,6 +12381,21 @@
     "현장점검",
     "화재안전"
    ]
+  },
+  "2681a13eb3b089db": {
+   "ts": 1797748691.146341,
+   "tok": [
+    "20",
+    "놓인",
+    "물류창고",
+    "붕괴",
+    "사각지대",
+    "설비",
+    "적재",
+    "점검",
+    "참사",
+    "평택"
+   ]
   }
  },
  "initialized": true,
@@ -12450,7 +12465,7 @@
  "last_gpt_heartbeat": "2026-12-20",
  "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/20 14:32",
+ "gpt_last_status_at": "12/20 15:38",
  "gpt_events": [
   {
    "ts": 1797487797.637266,
