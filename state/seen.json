@@ -12537,6 +12537,16 @@
     "현장점검",
     "화재"
    ]
+  },
+  "e89fa05f49ae751a": {
+   "ts": 1797767971.120379,
+   "tok": [
+    "구조",
+    "노트북",
+    "바뀌",
+    "사망",
+    "순간"
+   ]
   }
  },
  "initialized": true,
@@ -12606,7 +12616,7 @@
  "last_gpt_heartbeat": "2026-12-20",
  "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/20 17:46",
+ "gpt_last_status_at": "12/20 20:59",
  "gpt_events": [
   {
    "ts": 1797487797.637266,
