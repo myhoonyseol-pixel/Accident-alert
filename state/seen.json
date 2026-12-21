@@ -12139,6 +12139,18 @@
     "체계",
     "화재예방"
    ]
+  },
+  "b734489080abc52d": {
+   "ts": 1797814331.15836,
+   "tok": [
+    "공종",
+    "배근",
+    "사망",
+    "일성건설",
+    "작업중지",
+    "철근",
+    "추락사고"
+   ]
   }
  },
  "initialized": true,
@@ -12208,7 +12220,7 @@
  "last_gpt_heartbeat": "2026-12-21",
  "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/21 08:49",
+ "gpt_last_status_at": "12/21 09:52",
  "gpt_events": [
   {
    "ts": 1797491172.63422,
