@@ -1,17 +1,5 @@
 {
  "seen": {
-  "c419400df22f76fa": {
-   "ts": 1797458581.234059,
-   "tok": [
-    "17",
-    "부상",
-    "안전상황실",
-    "진주",
-    "추돌",
-    "통영대전고속도",
-    "화물차"
-   ]
-  },
   "56d083b533af9437": {
    "ts": 1797459544.929479,
    "tok": [
@@ -11722,7 +11710,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-23",
+ "last_heartbeat": "2026-12-24",
  "events": [
   {
    "ts": 1797559904.107699,
@@ -11801,9 +11789,9 @@
    "co": "GS건설"
   }
  ],
- "sent_since_heartbeat": 1,
- "last_gpt_heartbeat": "2026-12-23",
- "gpt_alerts_since_heartbeat": 4,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-24",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/24 06:46",
  "gpt_events": [
