@@ -11821,6 +11821,16 @@
     "작업자",
     "하이닉스"
    ]
+  },
+  "92482f68a7aebe44": {
+   "ts": 1798023016.263018,
+   "tok": [
+    "건설",
+    "건설현장",
+    "사망",
+    "순천",
+    "아파트"
+   ]
   }
  },
  "initialized": true,
@@ -11884,13 +11894,30 @@
    "reports": 1,
    "casualty": true,
    "co": "HD현대중공업"
+  },
+  {
+   "ts": 1798023025.426408,
+   "when": "12/23 14:21",
+   "title": "[단독] GS건설 또 사망사고… 순천 아파트 건설현장서 1명 숨져",
+   "updates": 0,
+   "tok": [
+    "건설",
+    "건설현장",
+    "사망",
+    "순천",
+    "아파트"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOEhULTNkaVFPdVZGRnd2cFhLWTVabDFtQU5jMXQ2aWlmR3cwM0FpM3prRF9yUWRyOG4yb1hwU3daNUFuYkJwZHhIeWpKU2czTllwbWZzY184eFlTT2R2ajFIOUh5VG9p0gFsQVVfeXFMUEpBbWxHc2xPZjZiLTJIdXlsOWFyMGd4aHdWNWc1b08wd01NRVo5UFI3Wmx0YmhCYWVsX2Jwd2dBV3VYZ3hQd0hhRHNvd0RSeWp1WG1LZmoxVlFnSkVVc1M4djAzTU0teVV2UDNh?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": "GS건설"
   }
  ],
- "sent_since_heartbeat": 0,
+ "sent_since_heartbeat": 1,
  "last_gpt_heartbeat": "2026-12-23",
- "gpt_alerts_since_heartbeat": 3,
+ "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/23 18:15",
+ "gpt_last_status_at": "12/23 19:50",
  "gpt_events": [
   {
    "ts": 1797556069.462903,
@@ -12026,6 +12053,15 @@
    "occurred": "12-23 09:30",
    "updates": 1,
    "co": "SK하이닉스"
+  },
+  {
+   "ts": 1798023023.229066,
+   "when": "12/23 14:21",
+   "title": "[단독] GS건설 또 사망사고… 순천 아파트 건설현장서 1명 숨져",
+   "what": "순천 아파트 건설현장서 노동자 사망",
+   "occurred": "",
+   "updates": 0,
+   "co": "GS건설"
   }
  ],
  "gpt_silent": [
