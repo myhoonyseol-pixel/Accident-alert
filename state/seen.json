@@ -1,19 +1,5 @@
 {
  "seen": {
-  "3f16f82c6a153505": {
-   "ts": 1797545073.982486,
-   "tok": [
-    "16",
-    "구조",
-    "매몰",
-    "붕괴사고",
-    "선반",
-    "시간째",
-    "위험물",
-    "창고",
-    "평택"
-   ]
-  },
   "6eb7fc0b1e6a89ed": {
    "ts": 1797546041.557731,
    "tok": [
@@ -9949,7 +9935,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-24",
+ "last_heartbeat": "2026-12-25",
  "events": [
   {
    "ts": 1797559904.107699,
@@ -10082,9 +10068,9 @@
    "co": ""
   }
  ],
- "sent_since_heartbeat": 3,
- "last_gpt_heartbeat": "2026-12-24",
- "gpt_alerts_since_heartbeat": 7,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-25",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/25 03:32",
  "gpt_events": [
