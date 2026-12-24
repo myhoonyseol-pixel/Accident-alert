@@ -9909,6 +9909,17 @@
     "예산군",
     "조치"
    ]
+  },
+  "12041b03b2563733": {
+   "ts": 1798129715.284387,
+   "tok": [
+    "사료공장",
+    "사망",
+    "순천",
+    "작업자",
+    "전남",
+    "폭발"
+   ]
   }
  },
  "initialized": true,
@@ -10025,13 +10036,31 @@
    "reports": 1,
    "casualty": true,
    "co": "GS건설"
+  },
+  {
+   "ts": 1798129724.840855,
+   "when": "12/24 23:27",
+   "title": "전남 순천 사료공장 폭발 사고…작업자 2명 숨져",
+   "updates": 0,
+   "tok": [
+    "사료공장",
+    "사망",
+    "순천",
+    "작업자",
+    "전남",
+    "폭발"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93Q2pHcHZmRlZUeG81eUluNXBSQ3V1VGxWbVBjMWFTSmlOc0dIcXBPek1BVHRvRHk3VGg2R1gzX3VXc3YzcHVENjYxOXoxckxqSzkzZklPbHI4SDZOMVVSQWg5RW1nVEZIdWplWm1B?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": ""
   }
  ],
- "sent_since_heartbeat": 2,
+ "sent_since_heartbeat": 3,
  "last_gpt_heartbeat": "2026-12-24",
- "gpt_alerts_since_heartbeat": 6,
+ "gpt_alerts_since_heartbeat": 7,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/24 20:58",
+ "gpt_last_status_at": "12/25 01:28",
  "gpt_events": [
   {
    "ts": 1797674823.337869,
@@ -10167,6 +10196,15 @@
    "occurred": "12-24 13:26",
    "updates": 0,
    "co": "GS건설"
+  },
+  {
+   "ts": 1798129722.564672,
+   "when": "12/24 23:27",
+   "title": "전남 순천 사료공장 폭발 사고…작업자 2명 숨져",
+   "what": "순천 사료공장 폭발로 작업자 2명 사망",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
   }
  ],
  "gpt_silent": [
