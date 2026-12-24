@@ -1,17 +1,5 @@
 {
  "seen": {
-  "7f462617388e7b4e": {
-   "ts": 1797502727.353925,
-   "tok": [
-    "굴착기마저",
-    "그곳",
-    "매몰됐는데",
-    "멈춰선",
-    "물류창고",
-    "작업자",
-    "평택"
-   ]
-  },
   "078cf0b674188f1a": {
    "ts": 1797504650.091643,
    "tok": [
@@ -10222,6 +10210,16 @@
     "피해",
     "화재"
    ]
+  },
+  "86ecf2bd161b9104": {
+   "ts": 1798107762.143219,
+   "tok": [
+    "건설",
+    "사망",
+    "안산성포지구",
+    "주상복합",
+    "중대재해"
+   ]
   }
  },
  "initialized": true,
@@ -10321,13 +10319,30 @@
    "reports": 2,
    "casualty": true,
    "co": "GS건설"
+  },
+  {
+   "ts": 1798107775.264169,
+   "when": "12/24 19:11",
+   "title": "GS건설, 안산성포지구 주상복합 현장서 중대재해 발생…사망자 1명",
+   "updates": 0,
+   "tok": [
+    "건설",
+    "사망",
+    "안산성포지구",
+    "주상복합",
+    "중대재해"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TaFZXdkgtbE1xMDd4TG85WE5STVhYY3lHUlMtcEdkaHN3NHAtZjJGMFhGMmxWMXhNTlp6ODR0bkk1QnNDWFJFYUpKLXZNd092Vy11WWNuRVpPclMtRXJoWWk4V0N3N252dWM0UnRlTXhWSnRhYVhrRTQwNA?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": "GS건설"
   }
  ],
- "sent_since_heartbeat": 1,
+ "sent_since_heartbeat": 2,
  "last_gpt_heartbeat": "2026-12-24",
  "gpt_alerts_since_heartbeat": 6,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/24 19:06",
+ "gpt_last_status_at": "12/24 19:22",
  "gpt_events": [
   {
    "ts": 1797674823.337869,
