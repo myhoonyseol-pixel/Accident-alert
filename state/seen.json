@@ -1,20 +1,5 @@
 {
  "seen": {
-  "2552b7ed6cbb91a7": {
-   "ts": 1797631651.438496,
-   "tok": [
-    "개선",
-    "대덕구",
-    "대덕구의원",
-    "대응체계",
-    "대형",
-    "예방",
-    "재난",
-    "정창희",
-    "촉구",
-    "화재"
-   ]
-  },
   "1949b451ed6c91d6": {
    "ts": 1797636382.746584,
    "tok": [
@@ -7785,7 +7770,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-25",
+ "last_heartbeat": "2026-12-26",
  "events": [
   {
    "ts": 1798023025.426408,
@@ -7879,9 +7864,9 @@
    "co": "한화오션"
   }
  ],
- "sent_since_heartbeat": 1,
- "last_gpt_heartbeat": "2026-12-25",
- "gpt_alerts_since_heartbeat": 4,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-26",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/26 06:54",
  "gpt_events": [
