@@ -9534,23 +9534,6 @@
  "last_heartbeat": "2026-12-25",
  "events": [
   {
-   "ts": 1797559904.107699,
-   "when": "12/18 09:37",
-   "title": "천안 페인트 원료 공장서 불…3명 사망",
-   "updates": 0,
-   "tok": [
-    "공장",
-    "사망",
-    "원료",
-    "천안",
-    "페인트"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wcUt2M2JtZU11SVRob3Nrb3ZWYmJJclU2aDJ6M0xWR1dmZDRYMjBXakxNTEhYQVJ0WnFzNDNKYngtV3JqTXd4dXNiXzNqSThRNmpBbi04R3RranU5UlE5bU5jRFRNZkwwU3c?oc=5",
-   "reports": 1,
-   "casualty": true,
-   "co": ""
-  },
-  {
    "ts": 1797565658.192196,
    "when": "12/18 12:35",
    "title": "평택시, 청북 위험물창고 선반 붕괴사고 재난안전대책본부 가동",
