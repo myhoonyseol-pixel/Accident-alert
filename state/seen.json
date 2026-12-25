@@ -7703,6 +7703,31 @@
     "추락",
     "한화오션"
    ]
+  },
+  "afa01bb63e9f170e": {
+   "ts": 1798210635.845046,
+   "tok": [
+    "40",
+    "거제조선소",
+    "건설현장",
+    "돌입",
+    "비상근무",
+    "사망",
+    "작업",
+    "중단",
+    "추락",
+    "한화오션"
+   ]
+  },
+  "4b8cbcd6730f8279": {
+   "ts": 1798210635.846023,
+   "tok": [
+    "61",
+    "시간",
+    "인천",
+    "쿠팡물류센터",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -7802,9 +7827,9 @@
  ],
  "sent_since_heartbeat": 1,
  "last_gpt_heartbeat": "2026-12-25",
- "gpt_alerts_since_heartbeat": 3,
+ "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/25 22:23",
+ "gpt_last_status_at": "12/25 23:57",
  "gpt_events": [
   {
    "ts": 1797924597.927608,
@@ -7940,6 +7965,15 @@
    "occurred": "12-25 15:29",
    "updates": 0,
    "co": "한화오션"
+  },
+  {
+   "ts": 1798210648.697734,
+   "when": "12/25 20:21",
+   "title": "인천 쿠팡물류센터 화재 61시간 만",
+   "what": "인천 쿠팡물류센터 화재",
+   "occurred": "",
+   "updates": 0,
+   "co": "쿠팡"
   }
  ],
  "gpt_silent": [
