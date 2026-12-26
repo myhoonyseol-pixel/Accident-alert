@@ -7786,6 +7786,31 @@
     "조선소",
     "추락해"
    ]
+  },
+  "00c198fefcdbbc52": {
+   "ts": 1798245334.410837,
+   "tok": [
+    "경기",
+    "고무공장",
+    "단계",
+    "대응",
+    "발령",
+    "소방당국",
+    "시흥",
+    "화재"
+   ]
+  },
+  "d657b8a6a4a3025e": {
+   "ts": 1798245334.411609,
+   "tok": [
+    "공장",
+    "단계",
+    "대응",
+    "미산동",
+    "발령",
+    "시흥",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -7885,9 +7910,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2026-12-26",
- "gpt_alerts_since_heartbeat": 0,
+ "gpt_alerts_since_heartbeat": 1,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/26 06:54",
+ "gpt_last_status_at": "12/26 09:35",
  "gpt_events": [
   {
    "ts": 1797928418.014062,
@@ -8023,6 +8048,15 @@
    "occurred": "",
    "updates": 0,
    "co": "쿠팡"
+  },
+  {
+   "ts": 1798245342.748649,
+   "when": "12/26 09:34",
+   "title": "[속보] 경기 시흥 고무공장서 화재…소방당국 대응 1단계 발령",
+   "what": "시흥 고무공장서 화재 발생",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
   }
  ],
  "gpt_silent": [
