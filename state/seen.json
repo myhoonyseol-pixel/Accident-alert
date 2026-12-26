@@ -1,18 +1,5 @@
 {
  "seen": {
-  "3e3309a6db6f4c91": {
-   "ts": 1797717450.286412,
-   "tok": [
-    "가로막",
-    "건설사고",
-    "규제",
-    "로봇",
-    "순위",
-    "위험",
-    "줄일",
-    "추락"
-   ]
-  },
   "fbf5193f45248729": {
    "ts": 1797723280.423461,
    "tok": [
@@ -7874,7 +7861,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-26",
+ "last_heartbeat": "2026-12-27",
  "events": [
   {
    "ts": 1798023025.426408,
@@ -7969,8 +7956,8 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-26",
- "gpt_alerts_since_heartbeat": 2,
+ "last_gpt_heartbeat": "2026-12-27",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/27 05:32",
  "gpt_events": [
