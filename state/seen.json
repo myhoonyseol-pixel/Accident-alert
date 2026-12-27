@@ -7879,6 +7879,29 @@
     "청주",
     "화재"
    ]
+  },
+  "a6b3beb3e8d1d77c": {
+   "ts": 1798350674.014213,
+   "tok": [
+    "건설현장",
+    "검사공장",
+    "반도체",
+    "사망",
+    "작업자",
+    "추락해"
+   ]
+  },
+  "3eab465dab069594": {
+   "ts": 1798350674.015213,
+   "tok": [
+    "건설현장",
+    "검사공장",
+    "반도체",
+    "사망",
+    "작업자",
+    "천안",
+    "추락해"
+   ]
   }
  },
  "initialized": true,
@@ -7974,13 +7997,31 @@
    "reports": 4,
    "casualty": true,
    "co": "한화오션"
+  },
+  {
+   "ts": 1798350688.673441,
+   "when": "12/27 14:48",
+   "title": "반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
+   "updates": 0,
+   "tok": [
+    "건설현장",
+    "검사공장",
+    "반도체",
+    "사망",
+    "작업자",
+    "추락해"
+   ],
+   "link": "https://www.joongang.co.kr/article/25491050",
+   "reports": 1,
+   "casualty": true,
+   "co": ""
   }
  ],
- "sent_since_heartbeat": 0,
+ "sent_since_heartbeat": 1,
  "last_gpt_heartbeat": "2026-12-27",
- "gpt_alerts_since_heartbeat": 1,
+ "gpt_alerts_since_heartbeat": 2,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/27 14:19",
+ "gpt_last_status_at": "12/27 14:51",
  "gpt_events": [
   {
    "ts": 1798023023.229066,
@@ -8114,7 +8155,7 @@
    "title": "천안 BIT산단 공장 신축 현장서 작업자 2명 10ｍ 아래 추락…심정지 이...",
    "what": "천안 신축공사 작업자 2명 추락",
    "occurred": "12-27 10:45",
-   "updates": 0,
+   "updates": 1,
    "co": ""
   }
  ],
