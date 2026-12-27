@@ -8455,6 +8455,17 @@
     "추락",
     "한화오션"
    ]
+  },
+  "352bed1ae0745b06": {
+   "ts": 1798368387.710924,
+   "tok": [
+    "건설현장",
+    "교통사고",
+    "잇따라",
+    "천안",
+    "추락",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -8574,7 +8585,7 @@
  "last_gpt_heartbeat": "2026-12-27",
  "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/27 19:14",
+ "gpt_last_status_at": "12/27 19:46",
  "gpt_events": [
   {
    "ts": 1798072391.733069,
