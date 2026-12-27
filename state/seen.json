@@ -8705,6 +8705,18 @@
     "컨테이너",
     "화재"
    ]
+  },
+  "bbb6b0ea5b0242f4": {
+   "ts": 1798399588.439314,
+   "tok": [
+    "178",
+    "공장화재",
+    "백령",
+    "안전안내",
+    "용인시",
+    "우드워커스",
+    "포곡읍"
+   ]
   }
  },
  "initialized": true,
@@ -8840,9 +8852,9 @@
  ],
  "sent_since_heartbeat": 2,
  "last_gpt_heartbeat": "2026-12-27",
- "gpt_alerts_since_heartbeat": 4,
+ "gpt_alerts_since_heartbeat": 5,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/28 00:13",
+ "gpt_last_status_at": "12/28 04:26",
  "gpt_events": [
   {
    "ts": 1798072391.733069,
@@ -8975,6 +8987,15 @@
    "when": "12/27 17:34",
    "title": "성탄절 연휴 마지막 날 강원 곳곳서 화재 잇따라…횡성 공장서 2억5000만원 피해",
    "what": "횡성 공장 화재로 2억5000만원 피해",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
+  },
+  {
+   "ts": 1798399598.54977,
+   "when": "12/27 22:52",
+   "title": "용인시 포곡읍 백령로 178 우드워커스 공장화재 안전안내",
+   "what": "용인 우드워커스 공장 화재",
    "occurred": "",
    "updates": 0,
    "co": ""
