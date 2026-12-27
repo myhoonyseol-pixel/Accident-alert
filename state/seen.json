@@ -8739,10 +8739,51 @@
     "큰불",
     "화재"
    ]
+  },
+  "41a1f003169c1b61": {
+   "ts": 1798408822.168341,
+   "tok": [
+    "28",
+    "건설현장",
+    "검사공장",
+    "반도체",
+    "안전상황실",
+    "작업자",
+    "천안",
+    "추락"
+   ]
+  },
+  "8a2fdd78fc591094": {
+   "ts": 1798408822.169358,
+   "tok": [
+    "50",
+    "가구",
+    "공장",
+    "만에",
+    "시간",
+    "용인",
+    "잡아",
+    "큰불",
+    "화재"
+   ]
+  },
+  "68a6a960fcf9abf2": {
+   "ts": 1798408822.170354,
+   "tok": [
+    "28",
+    "건설현장",
+    "검사공장",
+    "반도체",
+    "사망",
+    "안전상황실",
+    "작업자",
+    "천안",
+    "추락해"
+   ]
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-27",
+ "last_heartbeat": "2026-12-28",
  "events": [
   {
    "ts": 1798023025.426408,
@@ -8849,7 +8890,7 @@
     "추락해"
    ],
    "link": "https://www.joongang.co.kr/article/25491050",
-   "reports": 13,
+   "reports": 14,
    "casualty": true,
    "co": ""
   },
@@ -8872,9 +8913,9 @@
    "co": "에이치원건설"
   }
  ],
- "sent_since_heartbeat": 2,
- "last_gpt_heartbeat": "2026-12-27",
- "gpt_alerts_since_heartbeat": 6,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-28",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/28 06:28",
  "gpt_events": [
