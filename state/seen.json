@@ -9661,6 +9661,19 @@
     "폐기물수거장",
     "환경미화원"
    ]
+  },
+  "ac6340c704fb5055": {
+   "ts": 1798463443.627066,
+   "tok": [
+    "사망",
+    "생산제일주",
+    "작업자",
+    "조선업",
+    "중대재해",
+    "추구",
+    "한화오션",
+    "호황"
+   ]
   }
  },
  "initialized": true,
@@ -9798,7 +9811,7 @@
  "last_gpt_heartbeat": "2026-12-28",
  "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/28 21:23",
+ "gpt_last_status_at": "12/28 22:10",
  "gpt_events": [
   {
    "ts": 1798161841.581634,
