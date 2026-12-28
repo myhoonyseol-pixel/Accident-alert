@@ -9643,6 +9643,30 @@
     "중대재해",
     "한화오션"
    ]
+  },
+  "b540c7b6d1e28d4c": {
+   "ts": 1798454771.64252,
+   "tok": [
+    "60",
+    "끼임",
+    "리프트에",
+    "사망",
+    "수사",
+    "중대재해법",
+    "청소차"
+   ]
+  },
+  "d5e2c54d01edcefe": {
+   "ts": 1798454771.64418,
+   "tok": [
+    "14",
+    "개월간",
+    "계열사",
+    "공장",
+    "사망",
+    "시그넷",
+    "직원"
+   ]
   }
  },
  "initialized": true,
@@ -9778,9 +9802,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2026-12-28",
- "gpt_alerts_since_heartbeat": 3,
+ "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/28 18:11",
+ "gpt_last_status_at": "12/28 19:46",
  "gpt_events": [
   {
    "ts": 1798129722.564672,
@@ -9916,6 +9940,15 @@
    "occurred": "12-28 02:19",
    "updates": 0,
    "co": ""
+  },
+  {
+   "ts": 1798454780.996474,
+   "when": "12/28 17:31",
+   "title": "SK시그넷 공장서 직원 사망…계열사 14개월간 4명 숨져",
+   "what": "SK시그넷 공장에서 직원 사망",
+   "occurred": "",
+   "updates": 0,
+   "co": "SK시그넷"
   }
  ],
  "gpt_silent": [
