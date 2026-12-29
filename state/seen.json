@@ -1,16 +1,5 @@
 {
  "seen": {
-  "87b80aece55b1a03": {
-   "ts": 1797976543.740255,
-   "tok": [
-    "23",
-    "부상",
-    "안전상황실",
-    "추돌",
-    "평택제천고속도로",
-    "화물차"
-   ]
-  },
   "f3a146d0199db79c": {
    "ts": 1797977496.25864,
    "tok": [
@@ -10714,10 +10703,19 @@
     "중대재해",
     "한화오션"
    ]
+  },
+  "a441d1e6728d46ef": {
+   "ts": 1798581712.40089,
+   "tok": [
+    "사상",
+    "열다",
+    "폭발사고",
+    "화학물질"
+   ]
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-29",
+ "last_heartbeat": "2026-12-30",
  "events": [
   {
    "ts": 1798023025.426408,
@@ -10848,10 +10846,10 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-29",
- "gpt_alerts_since_heartbeat": 6,
+ "last_gpt_heartbeat": "2026-12-30",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/30 04:39",
+ "gpt_last_status_at": "12/30 07:02",
  "gpt_events": [
   {
    "ts": 1798345921.837313,
@@ -10949,7 +10947,7 @@
    "title": "[속보] 예산 화학공장서 폭발·화재…2명 화상·1명 연락두절",
    "what": "예산 화학공장 폭발로 2명 화상·1명 연락두절",
    "occurred": "",
-   "updates": 0,
+   "updates": 1,
    "co": ""
   },
   {
