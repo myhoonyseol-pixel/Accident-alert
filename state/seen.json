@@ -10758,6 +10758,18 @@
     "화재",
     "화학공장"
    ]
+  },
+  "3b1bde23efee72ef": {
+   "ts": 1798556582.683089,
+   "tok": [
+    "66",
+    "강릉",
+    "레미콘",
+    "부상",
+    "사업장",
+    "작업자",
+    "추락"
+   ]
   }
  },
  "initialized": true,
@@ -10893,9 +10905,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2026-12-29",
- "gpt_alerts_since_heartbeat": 5,
+ "gpt_alerts_since_heartbeat": 6,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/29 22:43",
+ "gpt_last_status_at": "12/30 00:03",
  "gpt_events": [
   {
    "ts": 1798264063.897171,
@@ -11028,6 +11040,15 @@
    "when": "12/29 22:27",
    "title": "[경기119] 단독주택·제조공장 등 도내 곳곳 잇단 화재",
    "what": "경기 제조공장 등 곳곳 화재",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
+  },
+  {
+   "ts": 1798556590.183455,
+   "when": "12/29 17:49",
+   "title": "강릉 레미콘 사업장서 추락 사고…66세 작업자 중상",
+   "what": "강릉 레미콘 사업장서 작업자 추락 중상",
    "occurred": "",
    "updates": 0,
    "co": ""
