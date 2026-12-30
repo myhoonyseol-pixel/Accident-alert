@@ -1,15 +1,5 @@
 {
  "seen": {
-  "92482f68a7aebe44": {
-   "ts": 1798023016.263018,
-   "tok": [
-    "건설",
-    "건설현장",
-    "사망",
-    "순천",
-    "아파트"
-   ]
-  },
   "73f30d70fbc4191e": {
    "ts": 1798023978.149246,
    "tok": [
@@ -11882,28 +11872,23 @@
     "이성진",
     "제자"
    ]
+  },
+  "a6e6a1de5c6b492e": {
+   "ts": 1798628237.022147,
+   "tok": [
+    "대전본부",
+    "민주노총",
+    "성심당",
+    "손가락",
+    "절단사고",
+    "촉구",
+    "특별노동감독"
+   ]
   }
  },
  "initialized": true,
  "last_heartbeat": "2026-12-30",
  "events": [
-  {
-   "ts": 1798023025.426408,
-   "when": "12/23 14:21",
-   "title": "[단독] GS건설 또 사망사고… 순천 아파트 건설현장서 1명 숨져",
-   "updates": 0,
-   "tok": [
-    "건설",
-    "건설현장",
-    "사망",
-    "순천",
-    "아파트"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOEhULTNkaVFPdVZGRnd2cFhLWTVabDFtQU5jMXQ2aWlmR3cwM0FpM3prRF9yUWRyOG4yb1hwU3daNUFuYkJwZHhIeWpKU2czTllwbWZzY184eFlTT2R2ajFIOUh5VG9p0gFsQVVfeXFMUEpBbWxHc2xPZjZiLTJIdXlsOWFyMGd4aHdWNWc1b08wd01NRVo5UFI3Wmx0YmhCYWVsX2Jwd2dBV3VYZ3hQd0hhRHNvd0RSeWp1WG1LZmoxVlFnSkVVc1M4djAzTU0teVV2UDNh?oc=5",
-   "reports": 1,
-   "casualty": true,
-   "co": "GS건설"
-  },
   {
    "ts": 1798097282.28528,
    "when": "12/24 16:22",
