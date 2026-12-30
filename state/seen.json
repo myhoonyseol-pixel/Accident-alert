@@ -12048,7 +12048,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-30",
+ "last_heartbeat": "2026-12-31",
  "events": [
   {
    "ts": 1798097282.28528,
@@ -12210,9 +12210,9 @@
    "co": ""
   }
  ],
- "sent_since_heartbeat": 2,
- "last_gpt_heartbeat": "2026-12-30",
- "gpt_alerts_since_heartbeat": 6,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2026-12-31",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/31 02:53",
  "gpt_events": [
