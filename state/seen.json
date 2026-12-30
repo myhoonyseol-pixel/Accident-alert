@@ -12048,6 +12048,25 @@
     "줄었다지만",
     "처벌"
    ]
+  },
+  "5226ad3ed8d72075": {
+   "ts": 1798647399.682129,
+   "tok": [
+    "180",
+    "30",
+    "강릉",
+    "고성",
+    "대전",
+    "대피",
+    "사건",
+    "사망",
+    "산업현장",
+    "오늘",
+    "요양병원",
+    "작업자",
+    "화재",
+    "환자"
+   ]
   }
  },
  "initialized": true,
@@ -12185,13 +12204,39 @@
    "reports": 1,
    "casualty": true,
    "co": ""
+  },
+  {
+   "ts": 1798647412.905249,
+   "when": "12/31 00:56",
+   "title": "[오늘(30일)의 사건·사고] 고성·강릉 산업현장서 근로자 2명 사망.. 대전 화재로 요양병원 환자 180명 대피",
+   "updates": 0,
+   "tok": [
+    "180",
+    "30",
+    "강릉",
+    "고성",
+    "대전",
+    "대피",
+    "사건",
+    "사망",
+    "산업현장",
+    "오늘",
+    "요양병원",
+    "작업자",
+    "화재",
+    "환자"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnWk8wRDl1SFducUNlVG01dWRsNW5BRng1UHRIeUxZZGxNS2pqVE5rX3hZb2V1M1JHb3hKXzk5aXczSml1N3d4clpySEsyWGMtNm1GWmE0emRfNjNjckE?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": ""
   }
  ],
- "sent_since_heartbeat": 1,
+ "sent_since_heartbeat": 2,
  "last_gpt_heartbeat": "2026-12-30",
  "gpt_alerts_since_heartbeat": 6,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/31 01:00",
+ "gpt_last_status_at": "12/31 01:16",
  "gpt_events": [
   {
    "ts": 1798406924.075245,
