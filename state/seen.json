@@ -1,23 +1,5 @@
 {
  "seen": {
-  "f6dd63a06d06f5ac": {
-   "ts": 1798149505.11893,
-   "tok": [
-    "공장",
-    "막을",
-    "부천",
-    "붕괴",
-    "예방",
-    "있는",
-    "재발",
-    "창고",
-    "추미애",
-    "평택",
-    "필요",
-    "행정",
-    "화재"
-   ]
-  },
   "643d285a0759849c": {
    "ts": 1798151405.171237,
    "tok": [
@@ -12964,7 +12946,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2026-12-31",
+ "last_heartbeat": "2027-01-01",
  "events": [
   {
    "ts": 1798199312.518204,
@@ -13073,8 +13055,8 @@
   }
  ],
  "sent_since_heartbeat": 0,
- "last_gpt_heartbeat": "2026-12-31",
- "gpt_alerts_since_heartbeat": 4,
+ "last_gpt_heartbeat": "2027-01-01",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "12/31 22:44",
  "gpt_events": [
