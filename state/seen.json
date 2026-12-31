@@ -12970,6 +12970,19 @@
     "한때",
     "화재"
    ]
+  },
+  "41c312722a6f53f2": {
+   "ts": 1798722720.196191,
+   "tok": [
+    "문자",
+    "물류창고",
+    "발송",
+    "이천",
+    "인근",
+    "재난",
+    "주민에",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -13101,9 +13114,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2026-12-31",
- "gpt_alerts_since_heartbeat": 3,
+ "gpt_alerts_since_heartbeat": 4,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "12/31 22:10",
+ "gpt_last_status_at": "12/31 22:12",
  "gpt_events": [
   {
    "ts": 1798449090.463355,
@@ -13237,6 +13250,15 @@
    "title": "인천 벽돌공장서 컨베이어·철제 프레임에 끼여 80대 사망",
    "what": "인천 벽돌공장서 선별 작업자 끼임 사망",
    "occurred": "12-24 12:30",
+   "updates": 0,
+   "co": ""
+  },
+  {
+   "ts": 1798722729.647467,
+   "when": "12/31 17:47",
+   "title": "이천 물류창고 화재…인근 주민에 재난 문자 발송",
+   "what": "이천 물류창고에서 화재 발생",
+   "occurred": "",
    "updates": 0,
    "co": ""
   }
