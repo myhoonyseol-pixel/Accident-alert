@@ -1,16 +1,5 @@
 {
  "seen": {
-  "12041b03b2563733": {
-   "ts": 1798129715.284387,
-   "tok": [
-    "사료공장",
-    "사망",
-    "순천",
-    "작업자",
-    "전남",
-    "폭발"
-   ]
-  },
   "3ea9dde7da84cd3f": {
    "ts": 1798133355.085544,
    "tok": [
@@ -13011,24 +13000,6 @@
  "initialized": true,
  "last_heartbeat": "2026-12-31",
  "events": [
-  {
-   "ts": 1798129724.840855,
-   "when": "12/24 23:27",
-   "title": "전남 순천 사료공장 폭발 사고…작업자 2명 숨져",
-   "updates": 0,
-   "tok": [
-    "사료공장",
-    "사망",
-    "순천",
-    "작업자",
-    "전남",
-    "폭발"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93Q2pHcHZmRlZUeG81eUluNXBSQ3V1VGxWbVBjMWFTSmlOc0dIcXBPek1BVHRvRHk3VGg2R1gzX3VXc3YzcHVENjYxOXoxckxqSzkzZklPbHI4SDZOMVVSQWg5RW1nVEZIdWplWm1B?oc=5",
-   "reports": 1,
-   "casualty": true,
-   "co": ""
-  },
   {
    "ts": 1798199312.518204,
    "when": "12/25 20:46",
