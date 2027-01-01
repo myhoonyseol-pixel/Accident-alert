@@ -12839,6 +12839,17 @@
     "예산",
     "인터뷰"
    ]
+  },
+  "fe6611ff14c0f886": {
+   "ts": 1798770020.6174,
+   "tok": [
+    "물류센터",
+    "사망",
+    "여주",
+    "작업자",
+    "추락",
+    "크레인"
+   ]
   }
  },
  "initialized": true,
@@ -12948,13 +12959,31 @@
    "reports": 1,
    "casualty": true,
    "co": ""
+  },
+  {
+   "ts": 1798770032.143391,
+   "when": "01/01 08:05",
+   "title": "여주 물류센터 타워크레인서 작업자 추락…2명 숨져",
+   "updates": 0,
+   "tok": [
+    "물류센터",
+    "사망",
+    "여주",
+    "작업자",
+    "추락",
+    "크레인"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1naDdpUkxrMlcxdlFrbkpYeFh1cFZEaUtIRUwxY2hZMHZ3R0FMWU41aXJoejNwelczdnoydWtZc3VaTzluWXlWYVdNNnp1VU1NdEpZSg?oc=5",
+   "reports": 1,
+   "casualty": true,
+   "co": ""
   }
  ],
- "sent_since_heartbeat": 0,
+ "sent_since_heartbeat": 1,
  "last_gpt_heartbeat": "2027-01-01",
- "gpt_alerts_since_heartbeat": 0,
+ "gpt_alerts_since_heartbeat": 1,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "01/01 09:13",
+ "gpt_last_status_at": "01/01 11:20",
  "gpt_events": [
   {
    "ts": 1798454780.996474,
@@ -13087,6 +13116,15 @@
    "when": "12/31 17:47",
    "title": "이천 물류창고 화재…인근 주민에 재난 문자 발송",
    "what": "이천 물류창고에서 화재 발생",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
+  },
+  {
+   "ts": 1798770029.054502,
+   "when": "01/01 08:05",
+   "title": "여주 물류센터 타워크레인서 작업자 추락…2명 숨져",
+   "what": "여주 물류센터 작업자 추락으로 2명 사망",
    "occurred": "",
    "updates": 0,
    "co": ""
