@@ -1,18 +1,5 @@
 {
  "seen": {
-  "fb7704929cd6b2cf": {
-   "ts": 1798235675.860402,
-   "tok": [
-    "김희철",
-    "사망",
-    "성탄절",
-    "작업장",
-    "죽음",
-    "체제",
-    "최소",
-    "한화오션"
-   ]
-  },
   "af6cab06b76551ed": {
    "ts": 1798240592.572862,
    "tok": [
@@ -12444,7 +12431,7 @@
   }
  },
  "initialized": true,
- "last_heartbeat": "2027-01-01",
+ "last_heartbeat": "2027-01-02",
  "events": [
   {
    "ts": 1798350688.673441,
@@ -12550,9 +12537,9 @@
    "co": ""
   }
  ],
- "sent_since_heartbeat": 1,
- "last_gpt_heartbeat": "2027-01-01",
- "gpt_alerts_since_heartbeat": 1,
+ "sent_since_heartbeat": 0,
+ "last_gpt_heartbeat": "2027-01-02",
+ "gpt_alerts_since_heartbeat": 0,
  "gpt_last_status": "ok",
  "gpt_last_status_at": "01/02 06:04",
  "gpt_events": [
