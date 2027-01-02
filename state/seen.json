@@ -11781,6 +11781,16 @@
     "주택시장",
     "처인구"
    ]
+  },
+  "c8f8f8dc56b5fb47": {
+   "ts": 1798891778.135366,
+   "tok": [
+    "공장",
+    "시간여",
+    "안성",
+    "원곡면",
+    "화재"
+   ]
   }
  },
  "initialized": true,
@@ -11892,9 +11902,9 @@
  ],
  "sent_since_heartbeat": 0,
  "last_gpt_heartbeat": "2027-01-02",
- "gpt_alerts_since_heartbeat": 1,
+ "gpt_alerts_since_heartbeat": 2,
  "gpt_last_status": "ok",
- "gpt_last_status_at": "01/02 20:53",
+ "gpt_last_status_at": "01/02 21:09",
  "gpt_events": [
   {
    "ts": 1798511649.971213,
@@ -12027,6 +12037,15 @@
    "when": "01/02 20:30",
    "title": "서산지역 연말 사건·사고 잇따라, 주택·공장 화재, 60대 여성 숨진 채 발견",
    "what": "서산서 60대 여성 숨진 채 발견",
+   "occurred": "",
+   "updates": 0,
+   "co": ""
+  },
+  {
+   "ts": 1798891785.922689,
+   "when": "01/02 16:15",
+   "title": "안성 원곡면 공장 화재 발생…2시간여",
+   "what": "안성 원곡면 공장 화재 발생",
    "occurred": "",
    "updates": 0,
    "co": ""
